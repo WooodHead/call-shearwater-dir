@@ -1,0 +1,211 @@
+{
+  "slug": "open-source-pbx-sip-and-sms-gateway-guide-2026",
+  "title": "Open-Source PBX, SIP Proxies & SMS Gateways Guide (2026)",
+  "summary": "Verified raw licenses, GitHub stars, commit dates, and self-hosting annual TCO across all 27 open-source VoIP, PBX, SIP proxy, voice AI, client SDK, and SMS gateway repositories.",
+  "publishedDate": "2026-12-21",
+  "sections": [
+    {
+      "heading": "Executive Summary & Non-Legal Disclaimer",
+      "paragraphs": [
+        "Open-source telephony eliminates per-seat software licenses, yet it rarely makes business calling free. Once you add redundant virtual machines, backups, monitoring, carrier SIP trunks, SMS API usage, and engineering hours for security patching and NAT troubleshooting, a 10-seat office almost always spends more to self-host than to buy commercial cloud phone seats. The real economic crossover happens at larger seat counts (often 50+ users), in custom voice AI infrastructure, or when you must avoid heavy contact center licenses like Twilio Flex.",
+        "This 2026 guide audits all 27 repositories marked open source in the CallShearwater catalog snapshot verified on 2026-12-21—representing 99,126 combined GitHub stars across five architecture layers: PBX and switch engines (7 repositories), SIP proxies, NAT traversal, observability, and rating (8), voice AI agent frameworks (3), client and browser SIP SDKs (5), and SMS gateways (4). Note that FreePBX manages an underlying Asterisk engine, though Asterisk itself is not listed as a separate entry in this 27-repository dataset.",
+        "Important legal, license, and regulatory notice: All license classifications and obligation notes below are strictly non-legal procurement summaries based on raw repository license metadata as of 2026-12-21. They do not constitute legal advice, copyright or patent opinion, telecom regulatory advice, TCPA consent advice, A2P 10DLC compliance advice, or E911 emergency calling certification advice. Have qualified IP and telecom counsel review exact LICENSE files, bundled third-party dependencies, and statutory emergency-calling requirements before shipping commercial products or self-hosted phone systems."
+      ],
+      "bullets": [
+        "License split across 27 repositories: 13 permissive (7 MIT, 3 Apache-2.0, 2 BSD-3-Clause, 1 BSD-2-Clause) and 14 copyleft (1 MPL-1.1, 4 GPL-2.0, 6 GPL-3.0, 3 AGPL-3.0).",
+        "Most starred segments: Voice AI agent frameworks lead momentum with Pipecat (17,962 stars) and LiveKit Agents (15,893 stars), followed by coturn (14,643), Janus (9,219), and Fonoster (8,192).",
+        "Freshness check: 24 of 27 repositories recorded commits in December 2026; 3 repositories pushed earlier in 2026 (Jasmin SMS Gateway 2026-04-26, SIP.js 2026-06-15, and playSMS 2026-07-08) and merit extra maintenance vetting.",
+        "10-seat illustrative TCO verdict: Self-hosted OSS + Telnyx including 6 hrs/mo of internal ops ($75/hr) totals $7,149.00/yr—more than double Quo Starter + SimpleTexting ($2,868.00/yr) and RingCentral Core + SimpleTexting ($3,468.00/yr).",
+        "50-seat illustrative TCO verdict: Excluding ops labor, OSS + Telnyx is $6,030.00/yr; including 16 hrs/mo of internal ops ($75/hr), it rises to $20,430.00/yr—slightly under Aircall Essentials ($20,748.00/yr) and far below Twilio Flex Named User ($93,726.00/yr), yet above RingCentral Core ($14,748.00/yr) and Quo Starter ($11,748.00/yr)."
+      ]
+    },
+    {
+      "heading": "Complete Verified 27-Repository Open-Source Matrix",
+      "paragraphs": [
+        "Every entry below copies the exact repository slug, raw license label, GitHub star count, and last commit date from the 2026-12-21 CallShearwater catalog snapshot. Note one metadata quirk explicitly flagged for verification: the TextBee row lists repository identifier vernu/textbee while its linked source URL in the catalog points to https://github.com/textbee/textbee.",
+        "Grouping the 27 repositories into five functional layers prevents apples-to-oranges comparisons. For instance, Kamailio and OpenSIPS are high-throughput SIP proxies and load balancers, not drop-in web softphones; pairing them with rtpengine, coturn, and HOMER builds a carrier-grade routing core rather than an office phone system."
+      ],
+      "table": {
+        "headers": ["Name", "Layer Group", "Repository", "Raw License", "Stars", "Last Pushed", "Primary Role"],
+        "rows": [
+          ["FreeSWITCH", "PBX & Switch", "signalwire/freeswitch", "MPL-1.1", "5,383", "2026-12-18", "Scalable switch for voice, SIP, conferencing, and IVR."],
+          ["FreePBX", "PBX & Switch", "FreePBX/core", "GPL-3.0", "197", "2026-12-16", "Web-based PBX management GUI running atop Asterisk."],
+          ["Fonoster", "PBX & Switch", "fonoster/fonoster", "MIT", "8,192", "2026-12-20", "Programmable VoIP and SIP platform (Twilio-style stack)."],
+          ["jambonz", "PBX & Switch", "jambonz/jambonz-feature-server", "MIT", "105", "2026-12-08", "Self-hosted voice CPaaS feature server for apps and AI."],
+          ["drachtio", "PBX & Switch", "drachtio/drachtio-server", "MIT", "341", "2026-12-08", "High-performance SIP server framework for Node.js apps."],
+          ["drachtio-srf", "PBX & Switch", "drachtio/drachtio-srf", "MIT", "229", "2026-12-15", "Node.js SIP routing framework built on drachtio-server."],
+          ["Janus", "PBX & Switch", "meetecho/janus-gateway", "GPL-3.0", "9,219", "2026-12-18", "General-purpose WebRTC and SIP gateway server."],
+          ["Kamailio", "SIP Proxy / NAT / Ops", "kamailio/kamailio", "GPL-2.0", "3,029", "2026-12-20", "High-speed SIP proxy, registrar, and call router."],
+          ["OpenSIPS", "SIP Proxy / NAT / Ops", "OpenSIPS/opensips", "GPL-2.0", "1,561", "2026-12-18", "Multi-functional SIP proxy, SBC, and load balancer."],
+          ["coturn", "SIP Proxy / NAT / Ops", "coturn/coturn", "BSD-3-Clause", "14,643", "2026-12-20", "TURN and STUN relay server for NAT traversal."],
+          ["rtpengine", "SIP Proxy / NAT / Ops", "sipwise/rtpengine", "GPL-3.0", "1,017", "2026-12-20", "Kernel-space RTP/SRTP media proxy for SIP clusters."],
+          ["HOMER", "SIP Proxy / NAT / Ops", "sipcapture/homer", "AGPL-3.0", "2,038", "2026-12-19", "SIP/VoIP packet capture, monitoring, and tracing platform."],
+          ["sngrep", "SIP Proxy / NAT / Ops", "irontec/sngrep", "GPL-3.0", "1,219", "2026-12-16", "Terminal SIP packet capture and call-flow debugger."],
+          ["CGRateS", "SIP Proxy / NAT / Ops", "cgrates/cgrates", "AGPL-3.0", "533", "2026-12-19", "Real-time telecom rating, billing, and OCS engine."],
+          ["dSIPRouter", "SIP Proxy / NAT / Ops", "dOpensource/dsiprouter", "Apache-2.0", "238", "2026-12-18", "Web UI over Kamailio for SIP trunk routing and peering."],
+          ["Pipecat", "Voice AI Agents", "pipecat-ai/pipecat", "BSD-2-Clause", "17,962", "2026-12-20", "Python framework for real-time voice and AI agents."],
+          ["LiveKit Agents", "Voice AI Agents", "livekit/agents", "Apache-2.0", "15,893", "2026-12-20", "Real-time voice AI phone and WebRTC agent framework."],
+          ["Bolna", "Voice AI Agents", "bolna-ai/bolna", "MIT", "865", "2026-12-20", "Conversational voice AI agent platform for phone calls."],
+          ["PJSIP", "Client & Browser SDK", "pjsip/pjproject", "GPL-2.0", "2,723", "2026-12-18", "C-based SIP, SDP, RTP, and multimedia protocol stack."],
+          ["JsSIP", "Client & Browser SDK", "versatica/JsSIP", "MIT", "2,619", "2026-12-19", "JavaScript SIP library over WebSocket for browsers."],
+          ["baresip", "Client & Browser SDK", "baresip/baresip", "BSD-3-Clause", "2,300", "2026-12-20", "Lightweight portable SIP user-agent and softphone."],
+          ["SIP.js", "Client & Browser SDK", "onsip/SIP.js", "MIT", "2,111", "2026-06-15", "Browser SIP signaling library for web softphones."],
+          ["Linphone", "Client & Browser SDK", "BelledonneCommunications/linphone-desktop", "GPL-3.0", "527", "2026-12-18", "Cross-platform desktop and mobile SIP softphone."],
+          ["TextBee", "SMS Gateways", "vernu/textbee", "AGPL-3.0", "3,461", "2026-12-20", "Android-device SMS gateway exposing REST APIs."],
+          ["Jasmin SMS Gateway", "SMS Gateways", "jookies/jasmin", "Apache-2.0", "1,220", "2026-04-26", "High-throughput SMPP and HTTP SMS gateway."],
+          ["playSMS", "SMS Gateways", "playsms/playsms", "GPL-3.0", "898", "2026-07-08", "Web portal for multi-gateway and bulk SMS management."],
+          ["Gammu", "SMS Gateways", "gammu/gammu", "GPL-2.0", "603", "2026-12-19", "CLI toolkit and daemon for GSM modem SMS delivery."]
+        ]
+      }
+    },
+    {
+      "heading": "Layer-by-Layer Architecture Notes",
+      "paragraphs": [
+        "Most production self-hosted deployments combine three or four repositories from different layers rather than running a single monolith. Understanding how the layers fit together keeps maintenance scope under control.",
+        "In the PBX and switch layer, FreePBX gives small IT teams a point-and-click administration GUI over Asterisk (note that Asterisk itself is maintained upstream and is outside our 27-repo table). FreeSWITCH handles heavier conferencing, programmable media, and IVR workloads under MPL-1.1. Teams replicating Twilio-like APIs in-house gravitate toward Fonoster, jambonz, or the drachtio plus drachtio-srf pair—all under MIT—while Janus bridges browser WebRTC traffic to SIP trunks.",
+        "In the SIP proxy, NAT, observability, and rating layer, Kamailio and OpenSIPS sit at the edge for registration, routing, failover, and SIP security; dSIPRouter adds an Apache-2.0 web console over Kamailio so operators avoid hand-editing routing scripts. Media traversal typically pairs rtpengine (kernel-space RTP/SRTP relaying) with coturn (TURN/STUN for WebRTC clients behind restrictive firewalls). For troubleshooting, sngrep provides fast terminal call-flow inspection during outages, HOMER collects historical SIP traces across nodes, and CGRateS handles real-time rating and prepaid balances when reselling minutes."
+      ],
+      "bullets": [
+        "Voice AI agents (3 repos): Pipecat (17,962 stars, BSD-2-Clause), LiveKit Agents (15,893 stars, Apache-2.0), and Bolna (865 stars, MIT) let developers run orchestration locally while still paying separate API bills for STT, LLM tokens, TTS voices, and PSTN SIP trunks.",
+        "Client and browser SIP SDKs (5 repos): Choose MIT-licensed JsSIP or SIP.js for browser dialers (noting JsSIP was pushed 2026-12-19 while SIP.js was last pushed 2026-06-15). Use BSD-3-Clause baresip for embedded/portable agents, and check GPL obligations carefully before embedding PJSIP (GPL-2.0) or Linphone (GPL-3.0) into closed-source apps.",
+        "SMS gateways (4 repos): Jasmin SMS Gateway (Apache-2.0, SMPP/HTTP) targets carrier-linked high throughput, playSMS (GPL-3.0) supplies a multi-gateway web portal, Gammu (GPL-2.0) drives USB/serial GSM modems, and TextBee (AGPL-3.0) turns Android phones into REST SMS relays. SIM/modem SMS relays are generally unsuitable for high-volume US commercial messaging without confirming carrier terms and A2P 10DLC rules."
+      ]
+    },
+    {
+      "heading": "Raw License Distribution & Non-Legal Procurement Summary",
+      "paragraphs": [
+        "Software procurement teams often overlook copyleft differences when embedding telecom libraries inside proprietary SaaS products or mobile apps. While running an unmodified GPL server solely for internal office phones usually avoids source-distribution triggers, modifying and hosting AGPL-3.0 software for external customers—or linking GPL-2.0/GPL-3.0 libraries into distributed desktop or mobile binaries—raises distinct source-disclosure considerations.",
+        "The summary below groups all 27 repositories strictly by their raw license string from the 2026-12-21 catalog. This table is an informational checklist to guide questions for your legal counsel, not legal advice."
+      ],
+      "table": {
+        "headers": ["License Family", "Count", "Catalog Repositories", "Non-Legal Summary for Buyers & Vendors"],
+        "rows": [
+          ["MIT", "7", "Bolna, drachtio, drachtio-srf, Fonoster, jambonz, JsSIP, SIP.js", "Permissive. Typically allows proprietary integration and SaaS hosting with copyright and license notice retention."],
+          ["Apache-2.0", "3", "dSIPRouter, Jasmin SMS Gateway, LiveKit Agents", "Permissive with explicit patent grant language in the license text; requires preserving notices and stating changes."],
+          ["BSD-3-Clause", "2", "baresip, coturn", "Permissive. Requires preserving copyright notice and prohibits unauthorized use of contributors' names for endorsement."],
+          ["BSD-2-Clause", "1", "Pipecat", "Permissive. Requires retaining the copyright notice, conditions, and disclaimer in source or binary redistributions."],
+          ["MPL-1.1", "1", "FreeSWITCH", "File-level weak copyleft. Modifications to MPL-covered files generally require sharing source for those files; separate modules may vary."],
+          ["GPL-2.0", "4", "Gammu, Kamailio, OpenSIPS, PJSIP", "Strong copyleft upon distribution. Linking PJSIP into closed-source apps typically triggers legal review or commercial dual-license evaluation."],
+          ["GPL-3.0", "6", "FreePBX, Janus, Linphone, playSMS, rtpengine, sngrep", "Strong copyleft with added patent and anti-tivoization provisions in v3. Review distribution vs. internal server operation separately."],
+          ["AGPL-3.0", "3", "CGRateS, HOMER, TextBee", "Network copyleft. Offering modified versions as a network service to external users typically triggers source-code availability obligations."]
+        ]
+      }
+    },
+    {
+      "heading": "Illustrative Self-Hosting Annual TCO vs. Commercial SaaS",
+      "paragraphs": [
+        "Every open-source software license in the table costs $0/mo, yet real operating budgets include cloud servers, monitoring/backups, PSTN voice trunks, business SMS delivery, and internal engineering labor. To illustrate the real crossover point, the table below compares an open-source phone and SMS stack against verified commercial SaaS rate cards from the 2026-12-21 CallShearwater catalog at two company sizes: a 10-seat SMB (5 DIDs, 3,000 voice mins/mo, 3 concurrent SIP channels, 2,500 SMS/mo) and a 50-seat organization (20 DIDs, 15,000 voice mins/mo, 12 concurrent SIP channels, 10,000 SMS/mo).",
+        "Explicit illustrative assumptions (these hosting and labor numbers are planning estimates, not vendor quotes): 10-seat infra/backups = $100/mo ($1,200/yr) and ops labor = 6 hrs/mo at $75/hr ($5,400/yr); 50-seat infra/backups = $300/mo ($3,600/yr) and ops labor = 16 hrs/mo at $75/hr ($14,400/yr). Carrier voice compares Telnyx ($0.007/min blended + $1.00 DID) and SIP.US ($19.99/ch + $1.00 DID). SMS uses Plivo SMS API ($19.75/mo at 2,500; $77.50/mo at 10,000) for OSS, 3CX, and Twilio Flex, while adding SimpleTexting annual ($89.00/mo at 2,500; $229.00/mo at 10,000) uniformly to Quo, RingCentral, and Aircall for comparable bulk campaign texting. Quo includes 1 number/user; RingCentral and Aircall comparisons assume base seats before extra add-on numbers or taxes."
+      ],
+      "table": {
+        "headers": ["Deployment Stack", "10-Seat Annual TCO (USD)", "10-Seat Monthly Eq.", "50-Seat Annual TCO (USD)", "50-Seat Monthly Eq.", "Key Cost Driver"],
+        "rows": [
+          ["OSS + Telnyx (excl. labor)", "$1,749.00", "$145.75", "$6,030.00", "$502.50", "Cash outlays only; hides patching, upgrades, and on-call hours."],
+          ["OSS + Telnyx (incl. ops labor)", "$7,149.00", "$595.75", "$20,430.00", "$1,702.50", "Engineering ops ($5,400 at 10 seats; $14,400 at 50 seats) dominates."],
+          ["OSS + SIP.US (incl. ops labor)", "$7,616.64", "$634.72", "$22,048.56", "$1,837.38", "3 ch at 10 seats ($59.97/mo); 12 ch at 50 seats ($239.88/mo)."],
+          ["3CX 16SC Basic + SIP.US (hybrid)", "$4,736.64", "$394.72", "$13,708.56", "$1,142.38", "$300/yr PBX license + reduced infra (60%) & labor (50% of OSS)."],
+          ["Quo Starter + SimpleTexting", "$2,868.00", "$239.00", "$11,748.00", "$979.00", "Quo $15/user/mo annual (1 num/user incl.) + SimpleTexting band."],
+          ["RingCentral Core + SimpleTexting", "$3,468.00", "$289.00", "$14,748.00", "$1,229.00", "RingEX Core $20/user/mo annual + SimpleTexting band."],
+          ["Aircall Essentials + SimpleTexting", "$4,668.00", "$389.00", "$20,748.00", "$1,729.00", "Aircall $30/user/mo annual + SimpleTexting band."],
+          ["Twilio Flex Named + Twilio + Plivo SMS", "$18,810.00", "$1,567.50", "$93,726.00", "$7,810.50", "Flex $150/user/mo + $0.014/min voice + $1.15 DID + Plivo SMS."]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Math Breakdown: 50-Seat Office Self-Hosting vs. SaaS",
+      "paragraphs": [
+        "Walking through the 50-seat line items makes the hidden trade-offs unmistakable. Assume 50 employees, 20 local DIDs, 15,000 voice mins/mo, 12 concurrent SIP channels (1,250 mins/ch/mo average for generous peak headroom), and 10,000 outbound SMS/mo."
+      ],
+      "bullets": [
+        "OSS + Telnyx (with labor): Hosting/backups $300.00 + voice (15,000 x $0.007 = $105.00) + DIDs (20 x $1.00 = $20.00) + Plivo SMS API $77.50 + engineering labor (16 hrs x $75 = $1,200.00) = $1,702.50/mo, or $20,430.00/yr.",
+        "OSS + Telnyx (cash only, zero labor billed): $502.50/mo, or $6,030.00/yr—an illusion if a salaried engineer spends two full workdays a month fixing NAT, TLS certificates, FreePBX modules, or carrier tickets.",
+        "3CX 16SC Basic hybrid benchmark: $300.00/yr license ($25.00/mo) + reduced hosting $180.00 + SIP.US 12 channels $239.88 + 20 DIDs $20.00 + Plivo SMS API $77.50 + halved ops labor (8 hrs x $75 = $600.00) = $1,142.38/mo, or $13,708.56/yr. Note that 16 simultaneous calls gives ~3:1 oversubscription for 50 seats; busier floors can upgrade to 24SC Basic ($600/yr) or 24SC Pro ($450/yr per catalog note).",
+        "RingCentral Core + SimpleTexting: (50 x $20.00) + $229.00 = $1,229.00/mo, or $14,748.00/yr.",
+        "Aircall Essentials + SimpleTexting: (50 x $30.00) + $229.00 = $1,729.00/mo, or $20,748.00/yr—$318.00/yr more than fully loaded OSS + Telnyx.",
+        "Twilio Flex Named User benchmark: (50 x $150.00) + (15,000 x $0.014) + (20 x $1.15) + $77.50 = $7,500.00 + $210.00 + $23.00 + $77.50 = $7,810.50/mo, or $93,726.00/yr. Avoiding 50 high-priced CCaaS seats yields a $73,296.00/yr gap versus fully loaded OSS + Telnyx—more than enough to fund custom jambonz, Fonoster, or LiveKit Agents engineering."
+      ]
+    },
+    {
+      "heading": "Maintenance Velocity & Security Operations Checklist",
+      "paragraphs": [
+        "Telecom infrastructure exposed to the public internet attracts automated SIP scanning and toll-fraud probing within minutes. Before committing to any self-hosted stack, evaluate upstream maintenance activity and plan operational safeguards from day one.",
+        "Out of the 27 catalog repositories, 24 recorded pushes in December 2026. Three projects showed earlier push dates in 2026: Jasmin SMS Gateway (2026-04-26), SIP.js (2026-06-15), and playSMS (2026-07-08). Older push dates do not prove a project is broken—mature signaling libraries often stabilize—but they justify checking open security issues, dependency updates, and fork activity before adopting them in greenfield stacks."
+      ],
+      "bullets": [
+        "Block toll fraud at the carrier: Enable international destination allow-lists and daily spend caps directly inside Telnyx, Plivo, or SIP.US before exposing any SIP registrar publicly.",
+        "Separate signaling from media debugging: Deploy sngrep for live CLI capture on lab/edge nodes and isolate HOMER with strict authentication and retention limits because SIP traces contain phone numbers and metadata.",
+        "Test upgrades on staging first: Schedule monthly maintenance windows for Linux kernel patches, rtpengine kernel module rebuilds, TLS certificate renewals, and FreePBX module updates.",
+        "Confirm E911 and SMS compliance separately: Running your own PBX or SMS gateway does not eliminate statutory E911 location reporting obligations, TCPA consent duties, or A2P 10DLC campaign registration rules.",
+        "Document runbooks for bus-factor protection: If only one engineer knows your Kamailio routing script or CGRateS tariff tables, factor in recruiting or contractor backup cost before rejecting commercial SaaS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why isn't Asterisk listed as its own row in the 27-repository table?",
+      "a": "The 2026-12-21 CallShearwater open-source catalog snapshot contains 27 verified repositories and lists FreePBX (FreePBX/core, GPL-3.0), which is the web administration GUI running atop Asterisk, rather than listing Asterisk separately. We exclude uncatalogued rows so every repository, star count, license, and commit date in the table traces directly to the verified snapshot."
+    },
+    {
+      "q": "When does a self-hosted open-source phone system actually beat commercial SaaS?",
+      "a": "In our illustrative models including internal ops labor at $75/hr, a 10-seat office spends $7,149/yr on OSS + Telnyx vs. $2,868/yr on Quo + SimpleTexting and $3,468/yr on RingCentral + SimpleTexting. Self-hosting starts winning once seat counts reach ~50+ versus mid-market suites like Aircall ($20,748/yr vs. $20,430/yr), when replacing $150/seat CCaaS platforms like Twilio Flex ($93,726/yr), or when custom AI voice routing demands direct SIP/media access."
+    },
+    {
+      "q": "Which catalog licenses are permissive vs. copyleft?",
+      "a": "Thirteen repositories carry permissive licenses: MIT (7), Apache-2.0 (3), BSD-3-Clause (2), and BSD-2-Clause (1). Fourteen carry copyleft licenses: MPL-1.1 (1: FreeSWITCH), GPL-2.0 (4: Gammu, Kamailio, OpenSIPS, PJSIP), GPL-3.0 (6: FreePBX, Janus, Linphone, playSMS, rtpengine, sngrep), and AGPL-3.0 (3: CGRateS, HOMER, TextBee). Always obtain formal legal review before distributing or commercializing modified code."
+    },
+    {
+      "q": "Do open-source AI voice frameworks like Pipecat and LiveKit Agents make AI calls free?",
+      "a": "No. Pipecat (BSD-2-Clause, 17,962 stars), LiveKit Agents (Apache-2.0, 15,893 stars), and Bolna (MIT, 865 stars) remove platform wrapper fees, but you still pay for cloud compute, PSTN SIP trunk minutes, speech-to-text APIs, LLM inference, and text-to-speech voices (or GPU hosting for self-hosted models)."
+    },
+    {
+      "q": "What is the risk of using TextBee or Gammu for US business SMS?",
+      "a": "TextBee (AGPL-3.0, Android REST relay) and Gammu (GPL-2.0, GSM modem daemon) are built for low-volume personal, lab, or localized cellular alerting. Sending commercial US bulk SMS over consumer SIM cards can trigger carrier suspension, lacks guaranteed deliverability, and does not replace A2P 10DLC compliance. High-volume US business texting generally relies on SMPP/API gateways connected to compliant carriers or registered APIs."
+    },
+    {
+      "q": "Which repositories in the 27-item catalog had the oldest commit dates?",
+      "a": "As of 2026-12-21, 24 repositories had pushes in December 2026. The three earlier 2026 push dates are Jasmin SMS Gateway (2026-04-26), SIP.js (2026-06-15), and playSMS (2026-07-08). Check recent PR activity and open security advisories before adopting any of the three for new mission-critical deployments."
+    },
+    {
+      "q": "Why does TextBee list two different GitHub strings in the catalog metadata?",
+      "a": "In the 2026-12-21 CallShearwater catalog snapshot, the repository field records vernu/textbee while the source link field points to https://github.com/textbee/textbee. We reproduce both values verbatim so procurement reviewers can verify the canonical upstream repository during security review."
+    }
+  ],
+  "sources": [
+    { "label": "FreeSWITCH (signalwire/freeswitch)", "url": "https://github.com/signalwire/freeswitch" },
+    { "label": "FreePBX (FreePBX/core)", "url": "https://github.com/FreePBX/core" },
+    { "label": "Fonoster (fonoster/fonoster)", "url": "https://github.com/fonoster/fonoster" },
+    { "label": "jambonz (jambonz/jambonz-feature-server)", "url": "https://github.com/jambonz/jambonz-feature-server" },
+    { "label": "drachtio (drachtio/drachtio-server)", "url": "https://github.com/drachtio/drachtio-server" },
+    { "label": "drachtio-srf (drachtio/drachtio-srf)", "url": "https://github.com/drachtio/drachtio-srf" },
+    { "label": "Janus Gateway (meetecho/janus-gateway)", "url": "https://github.com/meetecho/janus-gateway" },
+    { "label": "Kamailio (kamailio/kamailio)", "url": "https://github.com/kamailio/kamailio" },
+    { "label": "OpenSIPS (OpenSIPS/opensips)", "url": "https://github.com/OpenSIPS/opensips" },
+    { "label": "coturn (coturn/coturn)", "url": "https://github.com/coturn/coturn" },
+    { "label": "rtpengine (sipwise/rtpengine)", "url": "https://github.com/sipwise/rtpengine" },
+    { "label": "HOMER (sipcapture/homer)", "url": "https://github.com/sipcapture/homer" },
+    { "label": "sngrep (irontec/sngrep)", "url": "https://github.com/irontec/sngrep" },
+    { "label": "CGRateS (cgrates/cgrates)", "url": "https://github.com/cgrates/cgrates" },
+    { "label": "dSIPRouter (dOpensource/dsiprouter)", "url": "https://github.com/dOpensource/dsiprouter" },
+    { "label": "Pipecat (pipecat-ai/pipecat)", "url": "https://github.com/pipecat-ai/pipecat" },
+    { "label": "LiveKit Agents (livekit/agents)", "url": "https://github.com/livekit/agents" },
+    { "label": "Bolna (bolna-ai/bolna)", "url": "https://github.com/bolna-ai/bolna" },
+    { "label": "PJSIP (pjsip/pjproject)", "url": "https://github.com/pjsip/pjproject" },
+    { "label": "JsSIP (versatica/JsSIP)", "url": "https://github.com/versatica/JsSIP" },
+    { "label": "baresip (baresip/baresip)", "url": "https://github.com/baresip/baresip" },
+    { "label": "SIP.js (onsip/SIP.js)", "url": "https://github.com/onsip/SIP.js" },
+    { "label": "Linphone (BelledonneCommunications/linphone-desktop)", "url": "https://github.com/BelledonneCommunications/linphone-desktop" },
+    { "label": "TextBee (catalog link)", "url": "https://github.com/textbee/textbee" },
+    { "label": "Jasmin SMS Gateway (jookies/jasmin)", "url": "https://github.com/jookies/jasmin" },
+    { "label": "playSMS (playsms/playsms)", "url": "https://github.com/playsms/playsms" },
+    { "label": "Gammu (gammu/gammu)", "url": "https://github.com/gammu/gammu" },
+    { "label": "3CX — Annual PBX License Pricing", "url": "https://www.3cx.com/ordering/pricing/" },
+    { "label": "Quo (OpenPhone) — Pricing", "url": "https://www.quo.com/pricing" },
+    { "label": "RingCentral — Business Phone Pricing", "url": "https://www.ringcentral.com/pricing/business-phone" },
+    { "label": "Aircall — Pricing", "url": "https://aircall.io/pricing/" },
+    { "label": "Twilio Flex — Pricing", "url": "https://www.twilio.com/en-us/flex/pricing" },
+    { "label": "SimpleTexting — Pricing", "url": "https://simpletexting.com/pricing/" },
+    { "label": "SIP.US — Unlimited SIP Trunk Pricing", "url": "https://www.sip.us/pricing/" },
+    { "label": "Telnyx — Voice API & SIP Trunking Pricing", "url": "https://telnyx.com/pricing/voice-api" },
+    { "label": "Plivo — US SMS API Pricing", "url": "https://www.plivo.com/sms/pricing/us/" }
+  ]
+}

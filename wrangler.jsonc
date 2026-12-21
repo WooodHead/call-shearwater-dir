@@ -1,0 +1,56 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "call-shearwater-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "call-shearwater-dir-dev",
+      "routes": [{ "pattern": "callshearwater-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "f0bd7fca8ddc6b2a76afba7842cb019a"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "call-shearwater-dir-db-dev",
+          "database_id": "29ff3265-0aa9-4df1-a272-5bc8a939ea7e"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "call-shearwater-dir",
+      "routes": [{ "pattern": "callshearwater.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["41 6 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "f0bd7fca8ddc6b2a76afba7842cb019a"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "call-shearwater-dir-db",
+          "database_id": "dfa6c244-757a-4be6-803d-91b18a9feca4"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

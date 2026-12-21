@@ -1,0 +1,600 @@
+{
+  "slug": "call-tracking-and-business-sms-budget-guide-2026",
+  "title": "Call Tracking, Conversation Intel & Business SMS Budget Guide (2026)",
+  "summary": "Real 2026 rates across WhatConverts, Nimbata, Analytic Call Tracking, Fireflies, Avoma, Grain, SimpleTexting, EZ Texting, Textedly, SlickText, TextMagic, and Heymarket.",
+  "publishedDate": "2026-12-21",
+  "sections": [
+    {
+      "heading": "Scope, Verification Date, and Legal / Compliance Disclaimer",
+      "paragraphs": [
+        "Marketing and operations teams rarely buy call tracking, meeting recording, and business texting from a single invoice. In practice, a multi-location service brand ends up stacking three separate pricing models on top of each other: number-band tracking subscriptions, per-seat recorder licenses, and volume-tiered SMS credit plans.",
+        "This guide consolidates all 8 call tracking and conversation intelligence tools alongside all 10 business SMS platforms verified in CallShearwater on 2026-12-21 (18 commercial and freemium tools total). Every SaaS base figure reflects published USD list pricing in the CallShearwater catalog. External carrier surcharges and A2P 10DLC registration fees are separated explicitly in our worked case study so finance teams never confuse vendor software fees with pass-through carrier bills.",
+        "Important disclaimer: Published figures in this guide are budgeting estimates only and do not constitute legal advice, telecom regulatory guidance, TCPA consent advice, CTIA compliance approval, A2P 10DLC registration guarantees, call-recording consent rulings, or E911 compliance advice. SMS opt-in requirements, quiet-hour restrictions, SHAFT content prohibitions, A2P 10DLC vetting rules, and one-party versus all-party call-recording consent statutes vary by jurisdiction and carrier. Verify every campaign and recording workflow with qualified legal counsel and your registered messaging provider before launching traffic."
+      ],
+      "bullets": [
+        "Snapshot date: 2026-12-21 (USD published software rates before taxes, call-minute usage, and carrier messaging fees).",
+        "Coverage: 8 call tracking / conversation intelligence tools and 10 business SMS tools (18 products total).",
+        "Key separation: SaaS subscription tiers are tabulated strictly apart from illustrative A2P 10DLC and carrier pass-through fees.",
+        "Billing note: Where a vendor lists promotional pricing (such as Text Request) alongside standard rates, tables show the standard catalog band and note the promo in text."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Rate Card Matrix (8 Call Tracking + 10 Business SMS Tools)",
+      "paragraphs": [
+        "Notice how sharply pricing units split even inside the same category. Among the 8 call tracking and conversation intelligence tools, 3 bill by tracking-number bands (Analytic Call Tracking, Nimbata, WhatConverts) while 5 bill per paid recorder seat (Avoma, Claap, Fireflies.ai, Grain, tl;dv). Among the 10 business SMS platforms, 7 bill by monthly SMS volume bands, 1 bills per seat with a 2-user minimum (Heymarket), and 2 bill flat team rates (respond.io and Podium)."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Category",
+          "Unit",
+          "Modeled Plan",
+          "Annual / mo",
+          "Monthly / mo",
+          "Free Tier / Min",
+          "Verified Quota & Overage Notes"
+        ],
+        "rows": [
+          [
+            "Analytic Call Tracking",
+            "Call Tracking / Intel",
+            "Number band",
+            "Starter (+ usage)",
+            "$22",
+            "$22",
+            "no seat min",
+            "Starter $22/mo ($261/yr); Pro $59/mo ($711/yr); Agency $149/mo + usage."
+          ],
+          [
+            "Avoma",
+            "Call Tracking / Intel",
+            "Per seat",
+            "Startup (Recorder)",
+            "$19",
+            "$19",
+            "min 1",
+            "Startup $19/recorder/mo; Org $29; Enterprise $39. Viewers are free."
+          ],
+          [
+            "Claap",
+            "Call Tracking / Intel",
+            "Per seat",
+            "Pro",
+            "$32",
+            "$40",
+            "Free tier; min 1",
+            "Basic $0 free tier; Pro $32/$40 per license/mo; Business $60/$75."
+          ],
+          [
+            "Fireflies.ai",
+            "Call Tracking / Intel",
+            "Per seat",
+            "Pro",
+            "$10",
+            "$18",
+            "Free tier; min 1",
+            "Free $0; Pro $10/$18; Business $19/$29; Enterprise $39/seat/mo."
+          ],
+          [
+            "Grain",
+            "Call Tracking / Intel",
+            "Per seat",
+            "Starter",
+            "$15",
+            "$19",
+            "Free tier; min 1",
+            "Free $0; Starter $15/$19; Business $29/$39 per seat/mo."
+          ],
+          [
+            "Nimbata",
+            "Call Tracking / Intel",
+            "Number band",
+            "Pro (+ usage)",
+            "$35",
+            "$39",
+            "Free tier; no seat min",
+            "Entry $0 + usage (<=2 nums); Pro $35/$39 + usage for DNI & AI tagging; top band $89/$99."
+          ],
+          [
+            "tl;dv",
+            "Call Tracking / Intel",
+            "Per seat",
+            "Pro",
+            "$18",
+            "$18",
+            "Free tier; min 1",
+            "Free $0; Pro $18/seat/mo annual; Business $29/seat/mo annual (up to 40% off annual)."
+          ],
+          [
+            "WhatConverts",
+            "Call Tracking / Intel",
+            "Number band",
+            "Call Tracking",
+            "$40",
+            "$40",
+            "no seat min",
+            "Single Account $40/mo annual ($480/yr, includes $30/mo usage credit); bands $40/$60/$100."
+          ],
+          [
+            "EZ Texting",
+            "Business SMS",
+            "SMS band",
+            "Launch / Boost",
+            "$20",
+            "$25",
+            "no seat min",
+            "Launch $20/$25 (500 contacts, 6k/yr credits, $0.04 overage); Boost $60 ($0.035); Scale $100 ($0.03)."
+          ],
+          [
+            "Heymarket",
+            "Business SMS",
+            "Per seat",
+            "Standard",
+            "$20",
+            "$24",
+            "min 2",
+            "Standard $20/$24/user/mo (min 2 users, save up to 18%); Plus $41; Pro $62."
+          ],
+          [
+            "Podium",
+            "Business SMS",
+            "Flat team",
+            "Core",
+            "$399",
+            "$399",
+            "no seat min",
+            "Core $399/mo (reviews, webchat, SMS inbox); Pro $599/mo."
+          ],
+          [
+            "Postscript",
+            "Business SMS",
+            "SMS band",
+            "Starter ($49 min)",
+            "$49",
+            "$49",
+            "Free tier; no seat min",
+            "Starter $0 platform + $49 min spend ($0.009/SMS, $0.045/MMS + carrier fees); Growth $100; Pro $500."
+          ],
+          [
+            "respond.io",
+            "Business SMS",
+            "Flat team",
+            "Starter",
+            "$79",
+            "$99",
+            "no seat min",
+            "Starter $79/mo annual ($948/yr) or $99 monthly ($1,188/yr); Growth $159; Advanced $279."
+          ],
+          [
+            "SimpleTexting",
+            "Business SMS",
+            "SMS band",
+            "500-50k credits",
+            "$33.20",
+            "$41.50",
+            "no seat min",
+            "500 texts: $33.20/mo annual ($23.20 credits + $10 local num; $4 one-time reg); extra credits $0.055."
+          ],
+          [
+            "SlickText",
+            "Business SMS",
+            "SMS band",
+            "Starter 500-50k",
+            "$24.17",
+            "$29",
+            "no seat min",
+            "500 $29; 1k $49; 2k $79; 3.5k $129; 5k $169; 10k $319; 25k $579; 50k $939 (2 mo free yearly)."
+          ],
+          [
+            "Text Request",
+            "Business SMS",
+            "SMS band",
+            "Basic 1k-10k+",
+            "$59.99",
+            "$59.99",
+            "no seat min",
+            "Basic $59.99 ($47.99 promo, 1k texts, $0.058 extra); Starter $145 ($116 promo); Corporate $295; top $575."
+          ],
+          [
+            "Textedly",
+            "Business SMS",
+            "SMS band",
+            "Basic 500/600",
+            "$29",
+            "$29",
+            "no seat min",
+            "Basic 500/mo $29 ($348/yr lifts quota to 600); tiers $49, $79, $125, $169, $299, $420, $599."
+          ],
+          [
+            "TextMagic",
+            "Business SMS",
+            "SMS band",
+            "Pay-as-you-go SMS",
+            "$34.50",
+            "$34.50",
+            "no seat min",
+            "US SMS $0.049/SMS (1k = $49) + $10/mo toll-free number; free incoming/verification."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Call Tracking Number Bands and Recorder Seat Scaling",
+      "paragraphs": [
+        "Dynamic number insertion (DNI) costs jump discretely when you cross a number-band threshold. Crossing from 5 tracking numbers to 6 on Analytic Call Tracking pushes the monthly plan from $22 to $59 (+168%), and crossing from 15 to 16 jumps from $59 to $149 (+153% plus usage). WhatConverts smooths that ladder slightly ($40 up to 5 numbers including a $30/mo usage credit, $60 up to 15, $100 above 15). Nimbata offers a free entry band up to 2 numbers (plus usage), then charges $35/mo annual ($39 monthly) up to 10 numbers and $89/$99 above 10 (plus usage).",
+        "Conversation intelligence tools avoid number-band jumps altogether, scaling linearly by active recording seat. Note that Avoma explicitly makes viewer seats free, while Claap, Fireflies.ai, Grain, and tl;dv offer free entry tiers for light evaluation. Watch the annual-vs-monthly gap on Fireflies.ai Pro: paying monthly raises the rate from $10 to $18 per seat (+80%), lifting a 10-seat team's annual bill from $1,200 to $2,160."
+      ],
+      "table": {
+        "headers": [
+          "Number-Band Tool",
+          "3 Numbers",
+          "5 Numbers",
+          "15 Numbers",
+          "25 Numbers",
+          "Usage Caveat"
+        ],
+        "rows": [
+          [
+            "Analytic Call Tracking",
+            "$22",
+            "$22",
+            "$59",
+            "$149",
+            "Plus usage"
+          ],
+          [
+            "Nimbata",
+            "$35 / $39",
+            "$35 / $39",
+            "$89 / $99",
+            "$89 / $99",
+            "Plus usage; free up to 2 nums"
+          ],
+          [
+            "WhatConverts",
+            "$40",
+            "$40",
+            "$60",
+            "$100",
+            "Incl. $30/mo credit"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Per-Seat Conversation Intelligence Scaling (1 to 10 Recorder Seats)",
+      "paragraphs": [
+        "Cells displaying two amounts list Annual / Monthly billing per month. Where a single dollar figure appears, the verified catalog carries the same rate for both cycles. Teams where 20 managers read summaries but only 5 sales reps record calls should double-check whether free viewer roles are included before assigning paid seats to non-recording staff."
+      ],
+      "table": {
+        "headers": [
+          "Recorder Tool",
+          "1 Seat",
+          "3 Seats",
+          "5 Seats",
+          "10 Seats",
+          "Viewer / Free Tier Note"
+        ],
+        "rows": [
+          [
+            "Avoma",
+            "$19",
+            "$57",
+            "$95",
+            "$190",
+            "Free viewers"
+          ],
+          [
+            "Claap",
+            "$32 / $40",
+            "$96 / $120",
+            "$160 / $200",
+            "$320 / $400",
+            "Free tier available"
+          ],
+          [
+            "Fireflies.ai",
+            "$10 / $18",
+            "$30 / $54",
+            "$50 / $90",
+            "$100 / $180",
+            "Free tier available"
+          ],
+          [
+            "Grain",
+            "$15 / $19",
+            "$45 / $57",
+            "$75 / $95",
+            "$150 / $190",
+            "Free tier available"
+          ],
+          [
+            "tl;dv",
+            "$18",
+            "$54",
+            "$90",
+            "$180",
+            "Free tier available"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Business SMS Volume Scaling Matrix (500 to 50,000 SMS/Month)",
+      "paragraphs": [
+        "Table 4 compares all 10 business SMS platforms across four monthly volume checkpoints: 500, 2,500, 10,000, and 50,000 messages/month. Annual billing appears first, followed by monthly billing where the vendor publishes separate rates. Heymarket, respond.io, and Podium are included at the bottom with explicit seat or flat-suite labels so buyers can weigh volume-credit bundles against shared-inbox software."
+      ],
+      "table": {
+        "headers": [
+          "SMS Platform",
+          "Pricing Structure",
+          "500 SMS / mo",
+          "2,500 SMS / mo",
+          "10,000 SMS / mo",
+          "50,000 SMS / mo"
+        ],
+        "rows": [
+          [
+            "EZ Texting",
+            "Credit bundle",
+            "$20 / $25",
+            "$60 / $75",
+            "$100 / $125",
+            "$300 / $375"
+          ],
+          [
+            "Heymarket",
+            "Per seat (min 2)",
+            "$40 / $48 (2u)",
+            "$60 / $72 (3u)",
+            "$100 / $120 (5u)",
+            "$200 / $240 (10u)"
+          ],
+          [
+            "Podium",
+            "Flat local suite",
+            "$399",
+            "$399",
+            "$399",
+            "$399 (Core)"
+          ],
+          [
+            "Postscript",
+            "$0 + spend + carrier",
+            "$49",
+            "$49",
+            "$100",
+            "$500"
+          ],
+          [
+            "respond.io",
+            "Flat team base",
+            "$79 / $99",
+            "$79 / $99",
+            "$79 / $99",
+            "$79 / $99 (+usage)"
+          ],
+          [
+            "SimpleTexting",
+            "Credit bundle",
+            "$33.20 / $41.50",
+            "$89 / $109",
+            "$229 / $279",
+            "$799 / $949"
+          ],
+          [
+            "SlickText",
+            "Credit bundle",
+            "$24.17 / $29",
+            "$107.50 / $129",
+            "$265.83 / $319",
+            "$782.50 / $939"
+          ],
+          [
+            "Text Request",
+            "Credit bundle",
+            "$59.99",
+            "$145",
+            "$295",
+            "$575"
+          ],
+          [
+            "Textedly",
+            "Credit bundle",
+            "$29",
+            "$79",
+            "$169",
+            "$420"
+          ],
+          [
+            "TextMagic",
+            "PAYG + $10 TF",
+            "$34.50",
+            "$132.50",
+            "$500",
+            "$2,460"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Math Case Study 1: Combined Stack for 15 Tracking Numbers, 3 Recorders & 10,000 SMS/mo",
+      "paragraphs": [
+        "Suppose a regional home-services company runs paid search across three cities. It needs 15 call-tracking numbers for ad-source attribution, 3 paid recorder seats for sales-manager coaching (other office staff view clips free or via shared links), and 10,000 outbound/two-way SMS reminders and promotional alerts per month on annual billing.",
+        "Combining the three layers cleanly exposes how SaaS vendor choice swings annual software budgets by nearly $2,000 before a single carrier surcharge is billed. The Lean Stack (Nimbata $89 + Fireflies.ai Pro $30 + EZ Texting Scale $100) totals $219/month ($2,628/year). The Mid-Market Stack (WhatConverts $60 + Avoma Startup $57 + Textedly $169) totals $286/month ($3,432/year). The Agency / Coaching Stack (Analytic Call Tracking Professional $59 + Claap Pro $96 + SimpleTexting $229) totals $384/month ($4,608/year). Note that Nimbata and Analytic Call Tracking bill call minutes and SMS usage separately above the platform fee, whereas WhatConverts includes a $30/month usage credit.",
+        "Now separate external US A2P 10DLC registration and carrier pass-through fees from those SaaS base numbers. SimpleTexting's published catalog note explicitly lists a $4 one-time registration fee and a $10/month local number charge inside its 500-text entry tier. Beyond vendor-bundled items, illustrative third-party US A2P 10DLC brand/campaign vetting commonly adds roughly $4 to $44+ in one-time setup charges, roughly $10 to $15/month per active standard campaign, and roughly $0.003 to $0.005/SMS in carrier surcharges—about $30 to $50/month at 10,000 segments/month (note: starred row values in the table are illustrative budgeting allowances only, not guaranteed carrier tariffs or quotes from any specific vendor). Adding that illustrative band lifts total monthly outflow by $40–$65/month ($480–$780/year) on top of whichever SaaS stack you choose."
+      ],
+      "table": {
+        "headers": [
+          "Budget Stack (Annual SaaS Base)",
+          "15 Tracking Nums",
+          "3 Recorder Seats",
+          "10,000 SMS / mo",
+          "Monthly Total",
+          "Annual Total",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Lean Stack (Nimbata + Fireflies.ai + EZ Texting)",
+            "$89",
+            "$30 (3 × $10)",
+            "$100 (Scale)",
+            "$219",
+            "$2,628",
+            "$2,628 + external fees"
+          ],
+          [
+            "Mid-Market Stack (WhatConverts + Avoma + Textedly)",
+            "$60",
+            "$57 (3 × $19)",
+            "$169",
+            "$286",
+            "$3,432",
+            "$3,432 + external fees"
+          ],
+          [
+            "Agency / Coaching Stack (Analytic CT + Claap + SimpleTexting)",
+            "$59",
+            "$96 (3 × $32)",
+            "$229",
+            "$384",
+            "$4,608",
+            "$4,608 + $4 reg + ext."
+          ],
+          [
+            "Illustrative A2P 10DLC & Carrier Pass-Through (SEPARATE)",
+            "—",
+            "—",
+            "$10–$15/mo cam. + $30–$50/mo msg*",
+            "$40–$65/mo*",
+            "$480–$780/yr + $4–$44+ 1x*",
+            "Verify with carrier"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Math Case Study 2: PAYG SMS vs Bundled Tiers vs Shared Inbox Seats",
+      "paragraphs": [
+        "Pay-as-you-go texting sounds low-risk at launch, and below 500 messages/month it genuinely is: TextMagic charges $0.049/SMS plus a $10/month toll-free number, totaling $34.50/month ($414/year) for 500 messages with zero unused-credit waste and free incoming messages. Compare that to Text Request Basic ($59.99/mo standard, $47.99 promo for 1,000 texts) or Podium Core ($399/mo flat).",
+        "Fast-forward 12 months to 10,000 and 50,000 outbound SMS/month and PAYG economics collapse. At 10,000 SMS/month, TextMagic costs 10,000 × $0.049 + $10 = $500/month ($6,000/year). EZ Texting's modeled 10,000-band annual plan is $100/month ($1,200/year)—a $4,800/year gap. At 50,000 SMS/month, TextMagic reaches 50,000 × $0.049 + $10 = $2,460/month ($29,520/year), whereas EZ Texting is modeled at $300/month ($3,600/year), Textedly at $420/month ($5,040/year), Postscript Pro at $500/month plus carrier fees, and Text Request's top band at $575/month. Even accounting for EZ Texting's published overage rates ($0.04 Launch, $0.035 Boost, $0.03 Scale) or SimpleTexting's $0.055 extra credits, migrating off linear $0.049 PAYG before crossing 2,500–3,000 messages/month prevents thousands in unnecessary spend.",
+        "A similar mismatch hits solo operators shopping for shared-inbox tools. Heymarket Standard lists $20/user/mo annual ($24 monthly), yet enforces a 2-user minimum—so a solo business pays $40/month annual ($480/year) or $48/month monthly ($576/year). By contrast, a 10-person team paying $200/month annual on Heymarket spends more than double respond.io Starter's $79/month annual flat team base ($948/year, excluding messaging usage), though respond.io scales up to Growth ($159/mo) and Advanced ($279/mo) as automation needs grow."
+      ]
+    },
+    {
+      "heading": "Compliance Cost Drivers and SMS Procurement Checklist",
+      "paragraphs": [
+        "Before signing a marketing-text or call-tracking agreement, review six operational rules that frequently multiply monthly bills beyond list prices."
+      ],
+      "bullets": [
+        "Check character encoding and segment splitting: Standard GSM-7 SMS holds 160 characters per segment, while emojis or Unicode characters shorten segments sharply and turn one message into two or three billed credits.",
+        "Separate MMS from SMS quotas: Pictures and rich cards consume multiple credits or separate per-MMS rates (Postscript explicitly bills $0.045/MMS vs $0.009/SMS plus carrier fees).",
+        "Verify rollover versus expiring credits: SlickText highlights rollover credits across billing cycles; other platforms expire unused credits monthly, punishing seasonal businesses.",
+        "Audit opt-in records and STOP/HELP flows: Maintain timestamped consent logs, clear sender identity, and automated opt-out processing to limit filtering and carrier fines.",
+        "Confirm DNI usage charges on top of number bands: Ask Nimbata and Analytic Call Tracking for expected per-minute and per-number overage rates alongside the published platform tier.",
+        "Keep recorder licenses scoped to active hosts: Assign paid seats only to reps who record calls, and leave managers on free viewer accounts wherever supported (such as Avoma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are A2P 10DLC registration and carrier pass-through fees included in published SaaS SMS pricing?",
+      "a": "Usually not. Some vendors bundle or note small items (for example, SimpleTexting notes a $4 one-time registration and $10/mo local number inside its $33.20/mo annual 500-text entry plan), while Postscript explicitly states carrier fees are extra. Always budget brand/campaign vetting fees and per-segment carrier surcharges as a separate line item and verify current carrier schedules directly."
+    },
+    {
+      "q": "Which call tracking platform offers the lowest entry fee for 5 versus 15 numbers?",
+      "a": "At 5 numbers, Analytic Call Tracking Starter costs $22/mo (plus usage), Nimbata Pro costs $35/mo annual / $39 monthly (plus usage), and WhatConverts costs $40/mo annual (including a $30/mo usage credit). At 15 numbers, Analytic Call Tracking jumps to $59/mo (plus usage), WhatConverts sits at $60/mo, and Nimbata moves to its top band at $89/mo annual / $99 monthly (plus usage)."
+    },
+    {
+      "q": "Do all conversation intelligence seats cost the same whether a user records or only watches?",
+      "a": "No. Avoma explicitly notes that viewer seats are free while paid Startup seats ($19/recorder/mo annual) apply only to recorders. For Fireflies.ai, Grain, tl;dv, and Claap, confirm workspace viewer limits before buying full seats for non-recording managers."
+    },
+    {
+      "q": "When should a team leave pay-as-you-go SMS like TextMagic?",
+      "a": "TextMagic ($0.049/SMS + $10/mo toll-free number) is economical at 500 messages/month ($34.50/mo) and competitive for irregular reminders. Once monthly outbound volume consistently exceeds roughly 2,000–2,500 SMS/month ($108–$132.50/mo on TextMagic), tiered credit bundles like EZ Texting, Textedly, or SimpleTexting deliver significantly lower effective per-message rates."
+    },
+    {
+      "q": "Why does Podium cost $399/month while EZ Texting starts at $20/month annual?",
+      "a": "They target different budgets and workflows. EZ Texting sells credit-based mass SMS campaigns and drip sequences starting with 500 contacts and 6,000 yearly credits. Podium Core ($399/mo; Pro $599/mo) bundles a flat local-business lead conversion suite covering Google reviews, webchat, and a shared SMS inbox."
+    },
+    {
+      "q": "Does this guide replace TCPA, CTIA, or call-recording consent legal review?",
+      "a": "No. CallShearwater lists published USD pricing strictly for budget modeling. Before launching SMS campaigns or call recording, consult qualified legal counsel and your telecom carriers to confirm TCPA, CTIA, A2P 10DLC, and jurisdiction-specific recording consent requirements."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Analytic Call Tracking — Official Pricing Reference",
+      "url": "https://analyticcalltracking.com/pricing/"
+    },
+    {
+      "label": "Avoma — Official Pricing Reference",
+      "url": "https://www.avoma.com/pricing"
+    },
+    {
+      "label": "Claap — Official Pricing Reference",
+      "url": "https://www.claap.io/pricing"
+    },
+    {
+      "label": "Fireflies.ai — Official Pricing Reference",
+      "url": "https://fireflies.ai/pricing"
+    },
+    {
+      "label": "Grain — Official Pricing Reference",
+      "url": "https://grain.com/pricing"
+    },
+    {
+      "label": "Nimbata — Official Pricing Reference",
+      "url": "https://www.nimbata.com/pricing"
+    },
+    {
+      "label": "tl;dv — Official Pricing Reference",
+      "url": "https://tldv.io/app/pricing/"
+    },
+    {
+      "label": "WhatConverts — Official Pricing Reference",
+      "url": "https://www.whatconverts.com/pricing/"
+    },
+    {
+      "label": "EZ Texting — Official Pricing Reference",
+      "url": "https://www.eztexting.com/pricing"
+    },
+    {
+      "label": "Heymarket — Official Pricing Reference",
+      "url": "https://www.heymarket.com/pricing/"
+    },
+    {
+      "label": "Podium — Official Pricing Reference",
+      "url": "https://www.podium.com/pricing"
+    },
+    {
+      "label": "Postscript — Official Pricing Reference",
+      "url": "https://postscript.io/pricing"
+    },
+    {
+      "label": "respond.io — Official Pricing Reference",
+      "url": "https://respond.io/pricing"
+    },
+    {
+      "label": "SimpleTexting — Official Pricing Reference",
+      "url": "https://simpletexting.com/pricing/"
+    },
+    {
+      "label": "SlickText — Official Pricing Reference",
+      "url": "https://www.slicktext.com/pricing"
+    },
+    {
+      "label": "Text Request — Official Pricing Reference",
+      "url": "https://www.textrequest.com/pricing/"
+    },
+    {
+      "label": "Textedly — Official Pricing Reference",
+      "url": "https://www.textedly.com/pricing"
+    },
+    {
+      "label": "TextMagic — Official Pricing Reference",
+      "url": "https://www.textmagic.com/pricing/"
+    }
+  ]
+}

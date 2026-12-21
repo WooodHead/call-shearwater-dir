@@ -1,0 +1,201 @@
+{
+  "slug": "voice-api-sip-trunking-and-ai-agent-tco-2026",
+  "title": "Voice API, Elastic SIP Trunking & AI Voice Agent TCO (2026)",
+  "summary": "Compare per-minute bills across Twilio, Telnyx, Plivo, SignalWire, Voximplant, Retell AI, Vapi, Callin.io, Twilio Flex, SIP.US, and SIPTRUNK from 900 to 50,000 minutes/month.",
+  "publishedDate": "2026-12-21",
+  "sections": [
+    {
+      "heading": "Executive Summary & Scope Disclaimer",
+      "paragraphs": [
+        "Engineering and telecom procurement teams rarely pay the wrong headline rate for voice APIs or SIP trunks; they usually choose the wrong billing unit for their traffic shape. Low-volume pilots belong on metered APIs with zero channel minimums. High-utilization office and outbound trunks belong on unlimited per-channel plans. Automated AI voice agents sit in a third cost tier altogether, priced roughly seven to twenty-three times above raw PSTN termination per minute.",
+        "This 2026 procurement guide compares published USD rate cards verified on 2026-12-21 across all eight Voice and SIP API products in the CallShearwater catalog (Twilio, Telnyx, Plivo, Plivo SMS API, SignalWire, Voximplant, SIP.US, and SIPTRUNK) alongside four usage-based or hybrid AI voice and programmable contact center platforms (Retell AI, Vapi, Callin.io, and Twilio Flex). All worked models, breakeven thresholds, and monthly volume comparisons assume US local traffic unless otherwise noted.",
+        "Important compliance and legal notice: This guide is an independent cost-modeling and technical procurement reference only. It does not constitute telecommunications regulatory advice, TCPA or telemarketing compliance advice, A2P 10DLC campaign approval advice, E911 emergency calling certification advice, tax advice, or legal advice. Listed rates reflect public vendor pricing pages as of 2026-12-21 and exclude Universal Service Fund (USF) fees, state and local telecom taxes, carrier pass-through surcharges, STIR/SHAKEN attestation fees, international termination premiums, and A2P 10DLC brand or campaign registration fees unless explicitly noted. Confirm E911 dispatch obligations, robocall consent rules, and final contractual terms directly with carriers and qualified legal counsel before production deployment."
+      ],
+      "bullets": [
+        "Low volume (900 mins/mo, 2 redundant channels, 3 DIDs): Metered APIs cost $9.30 to $19.80/mo versus $42.98/mo on SIP.US and $52.90/mo on SIPTRUNK.",
+        "Single-channel breakeven vs. SIP.US ($19.99/ch): 1,175.9 mins/ch vs. Voximplant ($0.017/min), 1,427.9 mins/ch vs. Twilio outbound ($0.014/min), 1,738.3 mins/ch vs. Plivo outbound ($0.0115/min), and 2,855.7 mins/ch vs. Telnyx blended ($0.007/min).",
+        "Single-channel breakeven vs. SIPTRUNK ($24.95/ch): 1,467.6 mins/ch vs. Voximplant, 1,782.1 mins/ch vs. Twilio outbound, 2,169.6 mins/ch vs. Plivo outbound, and 3,564.3 mins/ch vs. Telnyx blended.",
+        "AI voice premium: At 3,000 mins/mo with one $1–$2 DID, modeled AI voice runtimes cost $302.00 to $482.00/mo compared with $26.00 to $58.50/mo for raw carrier voice minutes.",
+        "Human seat threshold on Twilio Flex: At $1.00 per active user-hour vs. $150/mo per Named User, the exact breakeven is 150 active user-hours per agent per month."
+      ]
+    },
+    {
+      "heading": "Complete Verified 2026 Rate Card Matrix (12 Products)",
+      "paragraphs": [
+        "Comparing programmable communications vendors accurately requires separating four distinct line items: transport minutes (inbound vs. outbound PSTN, or SIP/browser legs), concurrent channel leases, phone number rentals (DIDs and toll-free numbers), and application layers (AI speech-to-text, LLM inference, text-to-speech, SMS delivery, or contact center agent seats). Bundling these together hides where cost growth actually comes from.",
+        "The table below consolidates every verified USD rate from the 2026-12-21 CallShearwater catalog snapshot for the eight voice-sip-api products plus Retell AI, Vapi, Callin.io, and Twilio Flex. Where a vendor publishes separate inbound and outbound legs, both rates appear in the billing notes alongside the baseline rate used in our conservative outbound-leaning volume models."
+      ],
+      "table": {
+        "headers": ["Product", "Model", "Primary Billing Unit", "Baseline Rate (USD)", "DID / Number (USD/mo)", "Verified Rate Details (2026-12-21)"],
+        "rows": [
+          ["Telnyx", "Commercial", "Per-minute usage", "$0.007/min blended", "$1.00", "Voice API from $0.002/min + SIP trunk $0.005/min out, $0.003/min in (~$0.007/min blended)."],
+          ["Plivo", "Commercial", "Per-minute usage", "$0.0115/min out", "$0.50", "US Local outbound $0.0115/min, inbound $0.0055/min; SIP/Browser $0.0033/min; DID ~$0.50/mo."],
+          ["Twilio", "Freemium", "Per-minute usage", "$0.0140/min out", "$1.15", "Local outbound $0.0140/min, inbound $0.0085/min; Browser/app $0.0040/min; $15 free trial."],
+          ["Voximplant", "Commercial", "Per-minute usage", "$0.017/min", "$1.50", "US landline/mobile voice from $0.017/min; cloud signaling and AI voice runtime billed per usage."],
+          ["Plivo SMS API", "Commercial", "Per-SMS band", "$0.0077/SMS LC", "$0.50", "US Long Code $0.0077/SMS, Toll-Free $0.0079/SMS. Bands: 500 = $4.35; 2,500 = $19.75; 10,000 = $77.50; 50k+ cap band = $385.50."],
+          ["SIP.US", "Commercial", "Unlimited channel", "$19.99/ch/mo", "$1.00", "US48 and Canada unlimited SIP trunk channel; Standard DID $1.00/mo; Toll-free DID $2.95/mo."],
+          ["SIPTRUNK", "Commercial", "Unlimited channel", "$24.95/ch/mo", "$1.00", "Unlimited SIP trunk from $24.95/ch/mo; Standard DID $1.00/mo; Enhanced DID $2.50/mo; Toll-free $2.95/mo."],
+          ["SignalWire", "Commercial", "Per-minute AI runtime", "$0.16/min all-in", "$1.00", "All-in AI Agent Runtime $0.16/min (~$0.163–$0.168/min SIP/PSTN with STT, LLM, and TTS included)."],
+          ["Vapi", "Commercial", "Per-minute composable AI", "$0.10/min est.", "$2.00", "Deepgram ~$0.01/min + LLM $0.008–$0.045/min + ElevenLabs ~$0.02/min + platform ~$0.05/min (~$0.10/min est.)."],
+          ["Retell AI", "Commercial", "Per-minute AI voice", "$0.12/min baseline", "$2.00", "AI voice agents $0.07–$0.44/min pay-as-you-go depending on voice, LLM, and telephony selection."],
+          ["Callin.io", "Commercial", "Per-minute AI voice", "$0.16/min PAYG", "$2.00", "Pay-as-you-go $0.16/min (no monthly fee); $0.10/min with monthly plan; 60 free trial minutes."],
+          ["Twilio Flex", "Freemium", "Per seat or active hour", "$150/user/mo", "Carrier rate", "Free trial 30 active user-months; Named User $150/user/mo or $1/active user-hour (starting $35 MAU tier)."]
+        ]
+      }
+    },
+    {
+      "heading": "Reading the Fine Print Behind Headline Per-Minute Rates",
+      "paragraphs": [
+        "Even within raw voice APIs, apples-to-apples comparison requires separating pure SIP trunking from programmable call control and browser WebRTC legs. On Telnyx, pure outbound SIP costs $0.005/min and inbound costs $0.003/min, yielding a $0.004/min 50/50 mix before API orchestration; adding Call Control starts from $0.002/min, putting typical programmable traffic near the $0.007/min blended benchmark used in our tables. Plivo prices SIP and browser legs at $0.0033/min, inbound US local at $0.0055/min, and outbound US local at $0.0115/min. Twilio lists browser/app legs at $0.0040/min, inbound local at $0.0085/min, and outbound local at $0.0140/min.",
+        "Inbound-heavy support desks shift the math dramatically. A 50/50 inbound-and-outbound split drops Plivo from $0.0115/min to $0.0085/min and Twilio from $0.0140/min to $0.01125/min. Buyers who evaluate unlimited SIP channels solely against outbound headline rates frequently overbuy channels when half their calls are lower-cost inbound minutes.",
+        "For AI voice platforms, the headline minute rate depends heavily on model choice and voice synthesis quality. Retell AI spans $0.07/min to $0.44/min, meaning a 3,000-minute agent can cost anywhere from $212.00/mo at the floor (plus one $2.00 DID) to $1,322.00/mo with premium models and longer context windows. Vapi separates platform orchestration (~$0.05/min) from third-party Deepgram STT (~$0.01/min), LLM tokens ($0.008–$0.045/min), and ElevenLabs TTS (~$0.02/min), which gives engineering teams fine control to swap cheaper models later. SignalWire bundles STT, LLM, TTS, and runtime into $0.16/min (~$0.163–$0.168/min including SIP/PSTN), trading component tuning for predictable invoicing. Callin.io offers $0.16/min pay-as-you-go with 60 free minutes and drops to $0.10/min when paired with a monthly plan—always verify the required monthly plan fee before comparing it directly against pure pay-as-you-go runtimes."
+      ],
+      "bullets": [
+        "Separate media legs from control legs: A two-leg forwarded call (inbound caller plus outbound agent PSTN phone) bills two simultaneous PSTN minutes plus any recording or transcription add-ons.",
+        "Audit DID pricing at scale: At 100 local tracking numbers, the $0.65/mo gap between Plivo ($0.50/mo) and Twilio ($1.15/mo) equals $65/mo ($780/yr), and the $1.00/mo gap vs. Voximplant ($1.50/mo) equals $100/mo ($1,200/yr).",
+        "Include messaging separately: Plivo SMS API bills $0.0077/SMS on US Long Code and $0.0079/SMS on Toll-Free, with modeled bands including a single ~$0.50/mo DID ($4.35 for 500, $19.75 for 2,500, $77.50 for 10,000, and $385.50 for 50,000 messages)."
+      ]
+    },
+    {
+      "heading": "Volume Scaling Table: 900 to 50,000 Minutes per Month",
+      "paragraphs": [
+        "Fixed channel plans only save money when concurrent call channels run close to capacity. A realistic business-hour channel carries roughly 2,000 to 3,500 minutes per month once peak overlap and failover headroom are factored in (a 22-business-day, 8-hour schedule holds 10,560 theoretical minutes at 100% occupancy, which would cause busy signals during normal peaks). The scaling matrix below models realistic concurrent channels and local DID counts alongside pure metered voice APIs and AI voice agent runtimes.",
+        "Channel and DID assumptions by tier are: 900 mins/mo = 2 channels (minimum redundancy) and 3 DIDs; 3,000 mins/mo = 3 channels and 5 DIDs; 7,500 mins/mo = 5 channels and 10 DIDs; 15,000 mins/mo = 8 channels and 15 DIDs; 50,000 mins/mo = 20 channels and 25 DIDs. AI voice columns assume one $2.00/mo DID ($1.00/mo on SignalWire) so you can see the pure runtime scaling clearly. If an AI agent needs ten dedicated local numbers, add $18.00/mo on Vapi/Retell/Callin.io or $9.00/mo on SignalWire."
+      ],
+      "table": {
+        "headers": ["Provider / Model", "900 min (2 ch, 3 DID)", "3,000 min (3 ch, 5 DID)", "7,500 min (5 ch, 10 DID)", "15,000 min (8 ch, 15 DID)", "50,000 min (20 ch, 25 DID)"],
+        "rows": [
+          ["Telnyx ($0.007/min + $1.00 DID)", "$9.30", "$26.00", "$62.50", "$120.00", "$375.00"],
+          ["Plivo out ($0.0115/min + $0.50 DID)", "$11.85", "$37.00", "$91.25", "$180.00", "$587.50"],
+          ["Twilio out ($0.014/min + $1.15 DID)", "$16.05", "$47.75", "$116.50", "$227.25", "$728.75"],
+          ["Voximplant ($0.017/min + $1.50 DID)", "$19.80", "$58.50", "$142.50", "$277.50", "$887.50"],
+          ["SIP.US ($19.99/ch + $1.00 DID)", "$42.98", "$64.97", "$109.95", "$174.92", "$424.80"],
+          ["SIPTRUNK ($24.95/ch + $1.00 DID)", "$52.90", "$79.85", "$134.75", "$214.60", "$524.00"],
+          ["Vapi AI ($0.10/min est. + 1 DID)", "$92.00", "$302.00", "$752.00", "$1,502.00", "$5,002.00"],
+          ["Retell AI ($0.12/min base + 1 DID)", "$110.00", "$362.00", "$902.00", "$1,802.00", "$6,002.00"],
+          ["SignalWire AI ($0.16/min + 1 DID)", "$145.00", "$481.00", "$1,201.00", "$2,401.00", "$8,001.00"],
+          ["Callin.io PAYG ($0.16/min + 1 DID)", "$146.00", "$482.00", "$1,202.00", "$2,402.00", "$8,002.00"]
+        ]
+      },
+      "bullets": [
+        "Crossover sequence: SIP.US beats Voximplant and Twilio outbound by 7,500 mins/mo (5 channels), overtakes Plivo outbound by 15,000 mins/mo (8 channels), and approaches Telnyx at 50,000 mins/mo.",
+        "Channel-density sensitivity at 50,000 mins/mo: If traffic spreads evenly across shifts so 15 channels (3,333 mins/ch/mo) handle peak concurrency without blocking, SIP.US drops to $324.85/mo (15 x $19.99 + $25 DIDs), beating Telnyx blended ($375.00/mo) by $50.15/mo.",
+        "Callin.io monthly-plan note: At Callin.io's $0.10/min plan tier (excluding any monthly base fee), variable usage matches Vapi's ~$0.10/min estimate ($92 at 900 mins, $302 at 3,000 mins, $1,502 at 15,000 mins)."
+      ]
+    },
+    {
+      "heading": "Exact Single-Channel Breakeven Minutes Matrix",
+      "paragraphs": [
+        "Because standard local DID pricing is nearly identical on SIP.US, SIPTRUNK, and Telnyx ($1.00/mo each) and differs by only $0.15 to $0.50/mo versus Twilio ($1.15/mo), Plivo ($0.50/mo), and Voximplant ($1.50/mo), the cleanest way to decide between metered APIs and unlimited channels is to divide the channel price by your effective per-minute rate. That quotient gives the exact monthly minutes each individual concurrent channel must carry before an unlimited trunk breaks even.",
+        "Note that the table presents both outbound-oriented baseline rates and 50/50 inbound-plus-outbound blended rates. Telnyx pure SIP 50/50 equals ($0.005 + $0.003) / 2 = $0.0040/min; Plivo 50/50 equals ($0.0115 + $0.0055) / 2 = $0.0085/min; Twilio 50/50 equals ($0.0140 + $0.0085) / 2 = $0.01125/min. Add your Call Control or media recording fees back into the denominator before running the same division for your exact workload."
+      ],
+      "table": {
+        "headers": ["Metered Benchmark Rate", "Effective Rate ($/min)", "SIP.US Breakeven ($19.99/ch)", "SIPTRUNK Breakeven ($24.95/ch)", "Procurement Interpretation"],
+        "rows": [
+          ["Voximplant US voice", "$0.0170", "1,175.9 mins/ch/mo", "1,467.6 mins/ch/mo", "Low hurdle; steady PBX teams save fast on unlimited channels."],
+          ["Twilio local outbound", "$0.0140", "1,427.9 mins/ch/mo", "1,782.1 mins/ch/mo", "Outbound-heavy teams break even under 1.5 hrs/day per channel."],
+          ["Plivo local outbound", "$0.0115", "1,738.3 mins/ch/mo", "2,169.6 mins/ch/mo", "Moderate hurdle; best for sustained sales or dispatch lines."],
+          ["Twilio 50/50 in/out mix", "$0.01125", "1,776.9 mins/ch/mo", "2,217.8 mins/ch/mo", "Mixed queues move breakeven up by ~350–436 mins/ch/mo."],
+          ["Plivo 50/50 in/out mix", "$0.0085", "2,351.8 mins/ch/mo", "2,935.3 mins/ch/mo", "Balanced traffic favors metered Plivo for spiky teams."],
+          ["Telnyx blended (+API)", "$0.0070", "2,855.7 mins/ch/mo", "3,564.3 mins/ch/mo", "High hurdle; unlimited wins only with flat, dense call schedules."],
+          ["Telnyx local outbound SIP", "$0.0050", "3,998.0 mins/ch/mo", "4,990.0 mins/ch/mo", "Requires ~3–4 hrs active talk per channel every business day."],
+          ["Telnyx 50/50 pure SIP", "$0.0040", "4,997.5 mins/ch/mo", "6,237.5 mins/ch/mo", "Pure metered SIP stays cheaper unless channels run near full load."]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Math Case Study: 7,500 Voice Minutes, 10 DIDs, and 10,000 SMS",
+      "paragraphs": [
+        "Consider a growing regional service desk handling 7,500 US local voice minutes per month (roughly 341 minutes per business day), peaking at 5 simultaneous calls, maintaining 10 local DIDs for regional callbacks, and sending 10,000 US long-code SMS appointment reminders per month. To isolate carrier voice economics from packaged marketing software markups, all five voice architectures below are paired with Plivo SMS API at the 10,000-message band ($77.50/mo, reflecting 10,000 x $0.0077 = $77.00 plus ~$0.50 DID). For reference, running those same 10,000 texts on a turnkey SMB platform like SimpleTexting costs $229.00/mo billed annually ($279.00/mo monthly)—a $151.50/mo ($1,818.00/yr) spread purely for the packaged web inbox and campaign tools.",
+        "Monthly and annual math for each voice option (excluding taxes, USF, carrier surcharges, and A2P 10DLC registration):"
+      ],
+      "bullets": [
+        "Option A — Telnyx blended + Plivo SMS API: (7,500 x $0.007) + (10 x $1.00) + $77.50 = $52.50 + $10.00 + $77.50 = $140.00/mo ($1,680.00/yr).",
+        "Option B — Plivo outbound + Plivo SMS API: (7,500 x $0.0115) + (10 x $0.50) + $77.50 = $86.25 + $5.00 + $77.50 = $168.75/mo ($2,025.00/yr).",
+        "Option C — SIP.US (5 unlimited channels) + Plivo SMS API: (5 x $19.99) + (10 x $1.00) + $77.50 = $99.95 + $10.00 + $77.50 = $187.45/mo ($2,249.40/yr).",
+        "Option D — Twilio outbound + Plivo SMS API: (7,500 x $0.0140) + (10 x $1.15) + $77.50 = $105.00 + $11.50 + $77.50 = $194.00/mo ($2,328.00/yr).",
+        "Option E — SIPTRUNK (5 unlimited channels) + Plivo SMS API: (5 x $24.95) + (10 x $1.00) + $77.50 = $124.75 + $10.00 + $77.50 = $212.25/mo ($2,547.00/yr).",
+        "Sensitivity check: If outbound minutes climb from 7,500 to 10,000 mins/mo with the same 5 channels (2,000 mins/ch/mo), SIP.US stays fixed at $187.45/mo, whereas Plivo outbound jumps to $197.50/mo and Twilio outbound jumps to $229.00/mo—making SIP.US cheaper than both while Telnyx remains $157.50/mo."
+      ]
+    },
+    {
+      "heading": "AI Voice Agents vs. Twilio Flex Human Agent Economics",
+      "paragraphs": [
+        "Teams building automated phone receptionists often compare per-minute AI voice platforms directly against contact center seat fees like Twilio Flex. On Twilio Flex, you receive 30 active user-months as a free trial, after which pricing offers two tracks: Named User at $150/user/mo or active-hour metering at $1.00/active user-hour (with a starting $35 MAU tier). Dividing $150 by $1.00 gives a clean breakeven of exactly 150 active user-hours per month per agent.",
+        "For a 10-agent team working part-time or overflow shifts of 80 active hours/mo each, hourly Flex costs $800.00/mo versus $1,500.00/mo on Named User—saving $700.00/mo ($8,400/yr). Once full-time agents hit 160 active hours/mo each, hourly billing rises to $1,600.00/mo, making Named User ($1,500.00/mo) $100.00/mo cheaper (before underlying Twilio voice minutes and DIDs).",
+        "Now compare those numbers with 3,000 minutes of automated AI phone handling per month (roughly 50 hours of talk time across 1,000 three-minute calls, carrying one DID): Vapi estimated at $0.10/min costs $302.00/mo; Retell AI modeled at $0.12/min costs $362.00/mo (spanning $212.00/mo at $0.07/min to $1,322.00/mo at $0.44/min); SignalWire AI Agent Runtime at $0.16/min costs $481.00/mo; Callin.io pay-as-you-go at $0.16/min costs $482.00/mo. In other words, AI voice is dramatically cheaper than dedicated human staffing for repetitive 24/7 triage—yet dramatically more expensive than raw PSTN carrier minutes whenever a plain touch-tone IVR menu could collect the account number before handing off to an agent."
+      ],
+      "table": {
+        "headers": ["Staffing / Automation Option", "Monthly Workload Modeled", "Estimated Monthly Bill (USD)", "Unit Cost Basis & Notes"],
+        "rows": [
+          ["Vapi Composable AI (1 DID)", "3,000 AI talk mins (50 hrs)", "$302.00", "~$0.10/min (STT + LLM + TTS + $0.05 platform) + $2 DID"],
+          ["Retell AI Baseline (1 DID)", "3,000 AI talk mins (50 hrs)", "$362.00", "$0.12/min baseline ($212 at $0.07 floor; $1,322 at $0.44 cap)"],
+          ["SignalWire AI Runtime (1 DID)", "3,000 AI talk mins (50 hrs)", "$481.00", "$0.16/min all-in STT/LLM/TTS + $1 DID"],
+          ["Callin.io PAYG (1 DID)", "3,000 AI talk mins (50 hrs)", "$482.00", "$0.16/min PAYG + $2 DID (60 free mins; $0.10/min w/ plan)"],
+          ["Twilio Flex (10 part-time)", "10 agents x 80 active hrs", "$800.00", "$1.00/active user-hr (carrier voice & DIDs billed separately)"],
+          ["Twilio Flex (10 full-time)", "10 agents x 160 active hrs", "$1,500.00", "Named User $150/mo beats hourly ($1,600/mo) above 150 hrs"]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist: Hidden Costs, Bursting & Compliance Gates",
+      "paragraphs": [
+        "Unit-rate spreadsheets miss the operational terms that trigger surprise telecom invoices in quarter two. Before signing annual commits or porting production numbers, walk through the following technical and regulatory checkpoints with each shortlisted carrier.",
+        "Always check whether burst capacity is available on unlimited SIP channels. If your office buys five SIP.US channels ($99.95/mo) and a promotional campaign spikes to seven concurrent callers, metered bursting prevents dropped calls without forcing you to pay for seven full-time channels all year. Equally important, verify minimum billing increments (6-second vs. 60-second rounding): short automated voicemail drops and failed outbound dials cost significantly more under 60-second rounding than under 6-second rounding."
+      ],
+      "bullets": [
+        "Outbound/inbound ratio audit: Export 90 days of call detail records (CDRs) and calculate exact inbound vs. outbound shares before running breakeven math.",
+        "Billing increment check: Confirm whether the vendor rounds short calls to 6/6 seconds or 60/60 seconds, especially for outbound reminders and AI hang-ups.",
+        "E911 & emergency routing: Confirm static vs. dynamic dispatchable location support, per-number E911 surcharges, and compliance obligations for multi-line telephone systems (MLTS). This guide provides no E911 legal or engineering certification.",
+        "A2P 10DLC & STIR/SHAKEN: Budget separately for US business SMS brand vetting, campaign fees, carrier pass-through fees, and voice caller-ID attestation.",
+        "Failover carrier strategy: Never port every critical revenue number to a single SIP provider without verifying outbound failover routes across a second metered carrier such as Telnyx or Plivo.",
+        "Port-out terms and trial credits: Confirm Local Number Portability (LNP) timelines, port-out fees, and whether trial allowances (Twilio's $15 trial, Callin.io's 60 free minutes, Twilio Flex's 30 active user-months) cover full load testing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is an unlimited SIP trunk cheaper than a metered voice API?",
+      "a": "An unlimited SIP channel wins once each concurrent channel carries more monthly minutes than the channel price divided by your effective per-minute API rate. Against SIP.US ($19.99/ch/mo), breakeven is 1,175.9 mins/ch vs. Voximplant ($0.017/min), 1,427.9 mins/ch vs. Twilio outbound ($0.014/min), 1,738.3 mins/ch vs. Plivo outbound ($0.0115/min), and 2,855.7 mins/ch vs. Telnyx blended ($0.007/min). Against SIPTRUNK ($24.95/ch/mo), those hurdles rise to 1,467.6, 1,782.1, 2,169.6, and 3,564.3 mins/ch/mo respectively."
+    },
+    {
+      "q": "Why do Telnyx, Plivo, and Twilio show lower costs for inbound-heavy support teams?",
+      "a": "All three price US local inbound minutes well below outbound minutes: Telnyx SIP is $0.003/min in vs. $0.005/min out, Plivo is $0.0055/min in vs. $0.0115/min out, and Twilio is $0.0085/min in vs. $0.0140/min out. A 50/50 split raises SIP.US's breakeven hurdle to 2,351.8 mins/ch vs. Plivo and 4,997.5 mins/ch vs. Telnyx pure SIP."
+    },
+    {
+      "q": "How does Vapi's ~$0.10/min compare with Retell AI, SignalWire AI, and Callin.io?",
+      "a": "Vapi unbundles Deepgram (~$0.01/min), LLM ($0.008–$0.045/min), ElevenLabs (~$0.02/min), and platform orchestration (~$0.05/min) for roughly $0.10/min estimated. Retell AI spans $0.07–$0.44/min (modeled at $0.12/min baseline). SignalWire AI Agent Runtime bundles STT, LLM, and TTS into $0.16/min (~$0.163–$0.168/min SIP/PSTN). Callin.io charges $0.16/min pay-as-you-go with no monthly fee (60 free minutes) or $0.10/min with a monthly plan."
+    },
+    {
+      "q": "Should a 10-agent team pick Twilio Flex Named User or hourly billing?",
+      "a": "Divide $150/user/mo by $1.00/active user-hour: the exact breakeven is 150 active user-hours per agent per month. Seasonal, overflow, or part-time agents averaging 80 active hours/mo cost $800/mo total on hourly billing vs. $1,500/mo on Named User. Full-time agents logging 160 active hours/mo cost $1,600/mo hourly, making Named User $100/mo cheaper."
+    },
+    {
+      "q": "Why should we run deterministic IVR prompts on raw SIP before invoking an AI voice agent?",
+      "a": "Raw carrier minutes run $0.007 to $0.017/min, whereas AI voice runtimes run $0.10 to $0.16/min (up to $0.44/min on Retell AI premium stacks). Offloading language selection, business-hours notices, and keypad order lookup to a basic SIP/voice API leg before transferring qualified callers to the AI agent cuts monthly voice spend dramatically at 15,000+ minutes/mo."
+    },
+    {
+      "q": "What fees are excluded from the published rate tables in this guide?",
+      "a": "Published rates exclude USF assessments, state/local telecom taxes, regulatory recovery fees, carrier pass-through SMS surcharges, A2P 10DLC brand and campaign registration fees, STIR/SHAKEN attestation surcharges, call recording storage, transcription add-ons, E911 fees where separately billed, and international termination rates."
+    },
+    {
+      "q": "Does CallShearwater guarantee regulatory compliance for TCPA, A2P 10DLC, or E911?",
+      "a": "No. CallShearwater provides independent pricing research and cost modeling only. Telecom carriers, software vendors, and your organization remain solely responsible for TCPA consent compliance, A2P 10DLC vetting, E911 location accuracy, call recording consent laws, and contract review with qualified legal counsel."
+    }
+  ],
+  "sources": [
+    { "label": "Telnyx — Voice API & SIP Trunking Pricing", "url": "https://telnyx.com/pricing/voice-api" },
+    { "label": "Plivo — US Voice API Pricing", "url": "https://www.plivo.com/voice/pricing/us/" },
+    { "label": "Plivo — US SMS API Pricing", "url": "https://www.plivo.com/sms/pricing/us/" },
+    { "label": "Twilio — US Voice API Pricing", "url": "https://www.twilio.com/en-us/voice/pricing/us" },
+    { "label": "Twilio Flex — Pricing", "url": "https://www.twilio.com/en-us/flex/pricing" },
+    { "label": "Voximplant — Voice & AI Pricing", "url": "https://voximplant.com/pricing" },
+    { "label": "SignalWire — AI Agent & Voice Pricing", "url": "https://signalwire.com/pricing" },
+    { "label": "SIP.US — Unlimited SIP Trunk Pricing", "url": "https://www.sip.us/pricing/" },
+    { "label": "SIPTRUNK — SIP Trunk & DID Pricing", "url": "https://www.siptrunk.com/sip-trunk-pricing/" },
+    { "label": "Retell AI — Pay-as-you-go Pricing", "url": "https://www.retellai.com/pricing" },
+    { "label": "Vapi — Composable Voice AI Pricing", "url": "https://vapi.ai/pricing" },
+    { "label": "Callin.io — AI Phone Agent Pricing", "url": "https://callin.io/pricing" },
+    { "label": "SimpleTexting — Business SMS Benchmark Pricing", "url": "https://simpletexting.com/pricing/" }
+  ]
+}

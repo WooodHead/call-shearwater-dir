@@ -1,0 +1,2796 @@
+{
+  "verifiedDate": "2026-12-21",
+  "items": [
+    {
+      "slug": "3cx",
+      "name": "3CX",
+      "url": "https://www.3cx.com",
+      "pricingUrl": "https://www.3cx.com/ordering/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Software PBX phone system supporting self-hosting, BYO SIP trunks, and annual tiers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "16SC Basic Annual",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "note": "Annual PBX license: 16SC Basic $300/yr ($25/mo) to 24SC Basic $600/yr ($50/mo) / Pro $450/yr.",
+        "sourceUrl": "https://www.3cx.com/ordering/pricing/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "air-ai",
+      "name": "Smith.ai",
+      "url": "https://smith.ai",
+      "pricingUrl": "https://smith.ai/pricing",
+      "cat": "ccaas",
+      "desc": "Hybrid AI and live virtual receptionist service billed per call.",
+      "model": "quote"
+    },
+    {
+      "slug": "aircall",
+      "name": "Aircall",
+      "url": "https://aircall.io",
+      "pricingUrl": "https://aircall.io/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud phone built for sales and support teams with deep CRM integrations.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Essentials",
+        "annualMonthly": 30,
+        "monthlyRate": 40,
+        "note": "Essentials $30/license/mo annual (25% off annual -> ~$40 monthly); Professional $50/license/mo annual; AI Voice Agents $99/mo minimum.",
+        "sourceUrl": "https://aircall.io/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "aircall-altern",
+      "name": "Quicktalk",
+      "url": "https://www.quicktalk.com",
+      "pricingUrl": "https://www.quicktalk.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Simple cloud phone system for small businesses powered by Ringover.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Standard",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "note": "Standard $15/user/mo (up to 2 users, 1 number included); extra numbers $5/mo.",
+        "sourceUrl": "https://www.quicktalk.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "perNumberMonthly": 5
+      }
+    },
+    {
+      "slug": "airdial-mighty",
+      "name": "CrazyCall",
+      "url": "https://www.crazycall.com",
+      "pricingUrl": "https://www.crazycall.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Browser-based outbound sales dialer with call recording and scripts.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Plus (3 Users)",
+        "annualMonthly": 24,
+        "monthlyRate": 24,
+        "note": "Plus $24/mo (3 users, 5,000 web calls, +$8/user); Advanced $62/mo (5 users, unlimited web calls).",
+        "sourceUrl": "https://www.channels.app/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "airphone-toky",
+      "name": "Toky",
+      "url": "https://toky.co",
+      "pricingUrl": "https://toky.co/en/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Virtual business phone system with browser calling, SMS, and CRM sync.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Entrepreneur",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "note": "Entrepreneur $20/agent/mo annual ($25 monthly, min 1); Business $25/$35 (min 3 agents).",
+        "sourceUrl": "https://toky.co/en/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "allo-phone",
+      "name": "Allô",
+      "url": "https://www.withallo.com",
+      "pricingUrl": "https://www.withallo.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Mobile-first AI business phone system for small teams and field owners.",
+      "model": "quote"
+    },
+    {
+      "slug": "amazon-connect",
+      "name": "Amazon Connect",
+      "url": "https://aws.amazon.com/connect/",
+      "pricingUrl": "https://aws.amazon.com/connect/pricing/",
+      "cat": "ccaas",
+      "desc": "Pay-as-you-go AWS cloud contact center with usage-based voice and chat pricing.",
+      "model": "quote"
+    },
+    {
+      "slug": "attentive",
+      "name": "Attentive",
+      "url": "https://www.attentive.com",
+      "pricingUrl": "https://www.attentive.com",
+      "cat": "business-sms",
+      "desc": "Enterprise SMS and email marketing suite for high-volume retail brands.",
+      "model": "quote"
+    },
+    {
+      "slug": "avanser",
+      "name": "WildJar",
+      "url": "https://www.wildjar.com",
+      "pricingUrl": "https://www.wildjar.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Call tracking and AI speech intelligence built for ANZ and global agencies.",
+      "model": "quote"
+    },
+    {
+      "slug": "avoma",
+      "name": "Avoma",
+      "url": "https://www.avoma.com",
+      "pricingUrl": "https://www.avoma.com/pricing",
+      "cat": "call-tracking",
+      "desc": "AI meeting assistant and conversation intelligence with transparent seat tiers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Startup (Recorder)",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "note": "Startup $19/recorder/mo annual; Organization $29; Enterprise $39 (viewers free).",
+        "sourceUrl": "https://www.avoma.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "axvoice",
+      "name": "Axvoice",
+      "url": "https://www.axvoice.com",
+      "pricingUrl": "https://www.axvoice.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Low-cost residential and small-business VoIP service with unlimited calling plans.",
+      "model": "quote"
+    },
+    {
+      "slug": "bandwidth",
+      "name": "Bandwidth",
+      "url": "https://www.bandwidth.com",
+      "pricingUrl": "https://www.bandwidth.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Carrier-owned enterprise voice, messaging, and 911 emergency calling APIs.",
+      "model": "quote"
+    },
+    {
+      "slug": "baresip",
+      "name": "baresip",
+      "url": "https://github.com/baresip/baresip",
+      "pricingUrl": "https://github.com/baresip/baresip",
+      "cat": "voice-sip-api",
+      "desc": "Lightweight portable open-source SIP user-agent and audio/video softphone.",
+      "model": "oss",
+      "repo": "baresip/baresip",
+      "stars": 2300,
+      "license": "BSD-3-Clause",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "BSD-3-Clause",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted BSD-3-Clause repository.",
+        "sourceUrl": "https://github.com/baresip/baresip",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "bird-messagebird",
+      "name": "Bird",
+      "url": "https://bird.com",
+      "pricingUrl": "https://bird.com/pricing",
+      "cat": "voice-sip-api",
+      "desc": "Global SMS, voice, WhatsApp, and email API platform (formerly MessageBird).",
+      "model": "quote"
+    },
+    {
+      "slug": "birdeye-msg",
+      "name": "Birdeye Messaging",
+      "url": "https://birdeye.com",
+      "pricingUrl": "https://birdeye.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Multi-location customer messaging, reviews, and AI inbox platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "bland-ai",
+      "name": "Bland AI",
+      "url": "https://www.bland.ai",
+      "pricingUrl": "https://www.bland.ai",
+      "cat": "ccaas",
+      "desc": "Enterprise AI phone calling API for automated inbound and outbound voice.",
+      "model": "quote"
+    },
+    {
+      "slug": "bolna",
+      "name": "Bolna",
+      "url": "https://www.bolna.ai",
+      "pricingUrl": "https://github.com/bolna-ai/bolna",
+      "cat": "ccaas",
+      "desc": "Open-source conversational voice AI agent platform for phone calls.",
+      "model": "oss",
+      "repo": "bolna-ai/bolna",
+      "stars": 865,
+      "license": "MIT",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/bolna-ai/bolna",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "bulkvs",
+      "name": "BulkVS",
+      "url": "https://www.bulkvs.com",
+      "pricingUrl": "https://www.bulkvs.com/pricing.html",
+      "cat": "voice-sip-api",
+      "desc": "High-volume wholesale US SIP termination, origination, and DID routing.",
+      "model": "quote"
+    },
+    {
+      "slug": "calilio",
+      "name": "Calilio",
+      "url": "https://www.calilio.com",
+      "pricingUrl": "https://www.calilio.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Modern VoIP phone system with unified callbox and AI call insights.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Standard",
+        "annualMonthly": 12,
+        "monthlyRate": 15,
+        "note": "Standard $12/user/mo annual ($144/yr, $15 monthly); Business $28/$35/user/mo ($336/yr).",
+        "sourceUrl": "https://www.calilio.com/calilio-pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "callbox-tracker",
+      "name": "Analytic Call Tracking",
+      "url": "https://analyticcalltracking.com",
+      "pricingUrl": "https://analyticcalltracking.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "White-label agency call tracking platform with local and toll-free numbers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_number_band",
+        "planName": "Starter (+ usage)",
+        "annualMonthly": 22,
+        "monthlyRate": 22,
+        "note": "Starter $22/mo ($261/yr); Professional $59/mo ($711/yr); Agency $149/mo + usage.",
+        "sourceUrl": "https://analyticcalltracking.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 5,
+            "annualMonthly": 22,
+            "monthlyRate": 22
+          },
+          {
+            "upTo": 15,
+            "annualMonthly": 59,
+            "monthlyRate": 59
+          },
+          {
+            "upTo": 999,
+            "annualMonthly": 149,
+            "monthlyRate": 149
+          }
+        ]
+      }
+    },
+    {
+      "slug": "callfire",
+      "name": "CallFire",
+      "url": "https://www.callfire.com",
+      "pricingUrl": "https://www.callfire.com/pricing",
+      "cat": "business-sms",
+      "desc": "Cloud texting, voice broadcast, and IVR platform with credit bundles.",
+      "model": "quote"
+    },
+    {
+      "slug": "callhippo",
+      "name": "CallHippo",
+      "url": "https://callhippo.com",
+      "pricingUrl": "https://callhippo.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Virtual cloud phone system with global numbers and AI call analytics.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Starter",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "note": "Starter $19/user/mo; Professional $30/user/mo; Ultimate $42/user/mo.",
+        "sourceUrl": "https://callhippo.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "callin-io",
+      "name": "Callin.io",
+      "url": "https://callin.io",
+      "pricingUrl": "https://callin.io/pricing/",
+      "cat": "ccaas",
+      "desc": "No-code AI phone agents for inbound scheduling and outbound follow-ups.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "Pay as you go",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Pay-as-you-go $0.16/min (no monthly fee); $0.10/min with monthly plan; 60 free minutes.",
+        "sourceUrl": "https://callin.io/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 2,
+        "perMinuteRate": 0.16
+      }
+    },
+    {
+      "slug": "callsource",
+      "name": "CallSource",
+      "url": "https://www.callsource.com",
+      "pricingUrl": "https://www.callsource.com",
+      "cat": "call-tracking",
+      "desc": "Call tracking, scoring, and lead coaching for multi-location businesses.",
+      "model": "quote"
+    },
+    {
+      "slug": "calltrackingmetrics",
+      "name": "CallTrackingMetrics",
+      "url": "https://www.calltrackingmetrics.com",
+      "pricingUrl": "https://www.calltrackingmetrics.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Call tracking, form tracking, and contact center routing in one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "cgrates",
+      "name": "CGRateS",
+      "url": "https://github.com/cgrates/cgrates",
+      "pricingUrl": "https://github.com/cgrates/cgrates",
+      "cat": "oss-pbx",
+      "desc": "Real-time telecom rating, billing, and OCS engine for VoIP operators.",
+      "model": "oss",
+      "repo": "cgrates/cgrates",
+      "stars": 533,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-19",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 repository.",
+        "sourceUrl": "https://github.com/cgrates/cgrates",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "chorus-zoominfo",
+      "name": "Chorus by ZoomInfo",
+      "url": "https://www.chorus.ai",
+      "pricingUrl": "https://www.chorus.ai",
+      "cat": "call-tracking",
+      "desc": "Sales conversation intelligence integrated into the ZoomInfo GTM suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "claap",
+      "name": "Claap",
+      "url": "https://www.claap.io",
+      "pricingUrl": "https://www.claap.io/pricing",
+      "cat": "call-tracking",
+      "desc": "Call recording and AI sales coaching workspace with deal insights.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Pro",
+        "annualMonthly": 32,
+        "monthlyRate": 40,
+        "note": "Basic $0; Pro $32/license/mo annual ($40 monthly); Business $60/$75.",
+        "sourceUrl": "https://www.claap.io/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "clearstream",
+      "name": "Clearstream",
+      "url": "https://clearstream.io",
+      "pricingUrl": "https://clearstream.io/pricing/",
+      "cat": "business-sms",
+      "desc": "Text messaging software designed for nonprofits, teams, and organizations.",
+      "model": "quote"
+    },
+    {
+      "slug": "clicksendsms",
+      "name": "ClickSend",
+      "url": "https://www.clicksend.com",
+      "pricingUrl": "https://www.clicksend.com/us/pricing/",
+      "cat": "business-sms",
+      "desc": "Global SMS, MMS, voice, and fax gateway with pay-as-you-go credit rates.",
+      "model": "quote"
+    },
+    {
+      "slug": "close-calling",
+      "name": "Close",
+      "url": "https://www.close.com",
+      "pricingUrl": "https://www.close.com/pricing",
+      "cat": "ccaas",
+      "desc": "Inside-sales CRM with built-in VoIP calling, power dialer, and SMS.",
+      "model": "quote"
+    },
+    {
+      "slug": "cloudtalk",
+      "name": "CloudTalk",
+      "url": "https://www.cloudtalk.io",
+      "pricingUrl": "https://www.cloudtalk.io/pricing/",
+      "cat": "ccaas",
+      "desc": "AI call center software with power dialers, smart routing, and 160+ countries.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Starter",
+        "annualMonthly": 25,
+        "monthlyRate": 34,
+        "note": "Starter $25/user/mo annual ($34 monthly, min 1); Essential $29/$39; Expert $49/$69 (min 3 users).",
+        "sourceUrl": "https://www.cloudtalk.io/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "cm-com",
+      "name": "CM.com",
+      "url": "https://www.cm.com",
+      "pricingUrl": "https://www.cm.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Conversational commerce platform with SIP, voice, SMS, and WhatsApp APIs.",
+      "model": "quote"
+    },
+    {
+      "slug": "commio",
+      "name": "Commio",
+      "url": "https://www.commio.com",
+      "pricingUrl": "https://www.commio.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Intelligent cloud voice and SMS routing over 40+ underlying carriers.",
+      "model": "quote"
+    },
+    {
+      "slug": "community-sms",
+      "name": "Community",
+      "url": "https://www.community.com",
+      "pricingUrl": "https://www.community.com",
+      "cat": "business-sms",
+      "desc": "Direct-to-member SMS messaging platform for brands and media organizations.",
+      "model": "quote"
+    },
+    {
+      "slug": "contentguru",
+      "name": "storm (Content Guru)",
+      "url": "https://www.contentguru.com",
+      "pricingUrl": "https://www.contentguru.com",
+      "cat": "ccaas",
+      "desc": "Enterprise cloud contact center platform for regulated industries.",
+      "model": "quote"
+    },
+    {
+      "slug": "convoso",
+      "name": "Convoso",
+      "url": "https://www.convoso.com",
+      "pricingUrl": "https://www.convoso.com/pricing/",
+      "cat": "ccaas",
+      "desc": "High-volume outbound contact center dialer with compliance tools.",
+      "model": "quote"
+    },
+    {
+      "slug": "coturn",
+      "name": "coturn",
+      "url": "https://github.com/coturn/coturn",
+      "pricingUrl": "https://github.com/coturn/coturn",
+      "cat": "oss-pbx",
+      "desc": "Open-source TURN and STUN relay server supporting NAT traversal for VoIP.",
+      "model": "oss",
+      "repo": "coturn/coturn",
+      "stars": 14643,
+      "license": "BSD-3-Clause",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "BSD-3-Clause",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted BSD-3-Clause repository.",
+        "sourceUrl": "https://github.com/coturn/coturn",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "delacon",
+      "name": "Delacon",
+      "url": "https://delaconcorp.com",
+      "pricingUrl": "https://delaconcorp.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Global call tracking and speech analytics provider across APAC and Europe.",
+      "model": "quote"
+    },
+    {
+      "slug": "dexatel",
+      "name": "Dexatel",
+      "url": "https://dexatel.com",
+      "pricingUrl": "https://dexatel.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Global omnichannel SMS, voice, and OTP messaging API.",
+      "model": "quote"
+    },
+    {
+      "slug": "dialaxy",
+      "name": "Dialaxy",
+      "url": "https://dialaxy.com",
+      "pricingUrl": "https://dialaxy.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud phone system with virtual numbers, IVR, and CRM calling.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Basic",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "note": "Basic $15/mo (1 user, 1 US/CA number); Plus $30/mo (1 user + 2 agents, 2 numbers); Pro $45/mo.",
+        "sourceUrl": "https://dialaxy.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 2
+      }
+    },
+    {
+      "slug": "dialerhq",
+      "name": "DialerHQ",
+      "url": "https://www.dialerhq.com",
+      "pricingUrl": "https://www.dialerhq.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Enterprise cloud phone and virtual second-line app for sales teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "dialmycalls",
+      "name": "DialMyCalls",
+      "url": "https://www.dialmycalls.com",
+      "pricingUrl": "https://www.dialmycalls.com/pricing",
+      "cat": "business-sms",
+      "desc": "Mass text messaging and automated voice broadcast service for alerts.",
+      "model": "quote"
+    },
+    {
+      "slug": "dialpad",
+      "name": "Dialpad",
+      "url": "https://www.dialpad.com",
+      "pricingUrl": "https://www.dialpad.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "AI-powered business voice, meetings, and contact center platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "didlogic",
+      "name": "DIDLogic",
+      "url": "https://didlogic.com",
+      "pricingUrl": "https://didlogic.com/rates/",
+      "cat": "voice-sip-api",
+      "desc": "Wholesale SIP trunking and global DID numbers for call centers.",
+      "model": "quote"
+    },
+    {
+      "slug": "didww",
+      "name": "DIDWW",
+      "url": "https://www.didww.com",
+      "pricingUrl": "https://www.didww.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Global two-way SIP trunking and compliant local phone numbers in 80+ countries.",
+      "model": "quote"
+    },
+    {
+      "slug": "dixa-voice",
+      "name": "Dixa",
+      "url": "https://www.dixa.com",
+      "pricingUrl": "https://www.dixa.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Customer service platform blending voice, chat, email, and social queues.",
+      "model": "quote"
+    },
+    {
+      "slug": "drachtio",
+      "name": "drachtio",
+      "url": "https://drachtio.org",
+      "pricingUrl": "https://github.com/drachtio/drachtio-server",
+      "cat": "oss-pbx",
+      "desc": "Node.js-friendly high-performance SIP server framework for telephony apps.",
+      "model": "oss",
+      "repo": "drachtio/drachtio-server",
+      "stars": 341,
+      "license": "MIT",
+      "pushedAt": "2026-12-08",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/drachtio/drachtio-server",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "drachtio-srf",
+      "name": "drachtio-srf",
+      "url": "https://drachtio.org",
+      "pricingUrl": "https://github.com/drachtio/drachtio-srf",
+      "cat": "oss-pbx",
+      "desc": "Node.js SIP routing framework built on drachtio-server.",
+      "model": "oss",
+      "repo": "drachtio/drachtio-srf",
+      "stars": 229,
+      "license": "MIT",
+      "pushedAt": "2026-12-15",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/drachtio/drachtio-srf",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "dsiprouter",
+      "name": "dSIPRouter",
+      "url": "https://dsiprouter.org",
+      "pricingUrl": "https://github.com/dOpensource/dsiprouter",
+      "cat": "oss-pbx",
+      "desc": "Web UI for Kamailio providing SIP trunk routing and PBX peering.",
+      "model": "oss",
+      "repo": "dOpensource/dsiprouter",
+      "stars": 238,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 repository.",
+        "sourceUrl": "https://github.com/dOpensource/dsiprouter",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "emitrr",
+      "name": "Emitrr",
+      "url": "https://emitrr.com",
+      "pricingUrl": "https://emitrr.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "VoIP, two-way texting, and missed-call automation for local service businesses.",
+      "model": "quote"
+    },
+    {
+      "slug": "evox",
+      "name": "EVOX",
+      "url": "https://www.evoxglobal.com",
+      "pricingUrl": "https://www.evoxglobal.com/en/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Cloud phone system built for APAC and global distributed offices.",
+      "model": "quote"
+    },
+    {
+      "slug": "exotel",
+      "name": "Exotel",
+      "url": "https://exotel.com",
+      "pricingUrl": "https://exotel.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Cloud telephony and contact center platform across India, SEA, and MENA.",
+      "model": "quote"
+    },
+    {
+      "slug": "ez-texting",
+      "name": "EZ Texting",
+      "url": "https://www.eztexting.com",
+      "pricingUrl": "https://www.eztexting.com/pricing",
+      "cat": "business-sms",
+      "desc": "Mass text messaging and drip campaigns for SMB retail and service brands.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Launch / Boost",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "note": "Launch $20/mo annual (500 contacts, 6k yearly credits, $0.04 overage); Boost $60/mo ($0.035); Scale $100/mo ($0.03).",
+        "sourceUrl": "https://www.eztexting.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 20,
+            "monthlyRate": 25
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 60,
+            "monthlyRate": 75
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 100,
+            "monthlyRate": 125
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 300,
+            "monthlyRate": 375
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fireflies-ai",
+      "name": "Fireflies.ai",
+      "url": "https://fireflies.ai",
+      "pricingUrl": "https://fireflies.ai/pricing",
+      "cat": "call-tracking",
+      "desc": "AI notetaker capturing transcripts, action items, and conversation insights.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Pro",
+        "annualMonthly": 10,
+        "monthlyRate": 18,
+        "note": "Free $0; Pro $10/seat/mo annual ($18 monthly); Business $19/$29; Enterprise $39/seat/mo.",
+        "sourceUrl": "https://fireflies.ai/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "five9",
+      "name": "Five9",
+      "url": "https://www.five9.com",
+      "pricingUrl": "https://www.five9.com/products/pricing",
+      "cat": "ccaas",
+      "desc": "Intelligent cloud contact center with omnichannel routing and WEM.",
+      "model": "quote"
+    },
+    {
+      "slug": "flowroute",
+      "name": "Flowroute",
+      "url": "https://www.flowroute.com",
+      "pricingUrl": "https://www.flowroute.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Elastic SIP trunking and SMS messaging for developer voice stacks.",
+      "model": "quote"
+    },
+    {
+      "slug": "fluentstream",
+      "name": "FluentStream",
+      "url": "https://fluentstream.com",
+      "pricingUrl": "https://fluentstream.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Hosted VoIP phone system built for fast-growing customer service teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "fonoster",
+      "name": "Fonoster",
+      "url": "https://fonoster.com",
+      "pricingUrl": "https://github.com/fonoster/fonoster",
+      "cat": "oss-pbx",
+      "desc": "Open-source Twilio alternative for programmable VoIP, SIP, and voice apps.",
+      "model": "oss",
+      "repo": "fonoster/fonoster",
+      "stars": 8192,
+      "license": "MIT",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/fonoster/fonoster",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "freepbx",
+      "name": "FreePBX",
+      "url": "https://github.com/FreePBX/core",
+      "pricingUrl": "https://github.com/FreePBX/core",
+      "cat": "oss-pbx",
+      "desc": "Web-based open-source PBX management GUI built on top of Asterisk.",
+      "model": "oss",
+      "repo": "FreePBX/core",
+      "stars": 197,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-16",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/FreePBX/core",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "freeswitch",
+      "name": "FreeSWITCH",
+      "url": "https://freeswitch.com/#getting-started",
+      "pricingUrl": "https://github.com/signalwire/freeswitch",
+      "cat": "oss-pbx",
+      "desc": "Scalable open-source communications switch for voice, SIP, and IVR.",
+      "model": "oss",
+      "repo": "signalwire/freeswitch",
+      "stars": 5383,
+      "license": "MPL-1.1",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MPL-1.1",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MPL-1.1 repository.",
+        "sourceUrl": "https://github.com/signalwire/freeswitch",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "freshcaller",
+      "name": "Freshdesk Contact Center",
+      "url": "https://www.freshworks.com/freshcaller-cloud-pbx/",
+      "pricingUrl": "https://www.freshworks.com/freshcaller-cloud-pbx/pricing/",
+      "cat": "ccaas",
+      "desc": "Cloud phone and contact center with IVR, call queues, and live monitoring.",
+      "model": "quote"
+    },
+    {
+      "slug": "gammu",
+      "name": "Gammu",
+      "url": "https://wammu.eu/gammu/",
+      "pricingUrl": "https://github.com/gammu/gammu",
+      "cat": "business-sms",
+      "desc": "Command-line toolkit and daemon for sending SMS over GSM modems.",
+      "model": "oss",
+      "repo": "gammu/gammu",
+      "stars": 603,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-19",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-2.0 repository.",
+        "sourceUrl": "https://github.com/gammu/gammu",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "genesys-cloud",
+      "name": "Genesys Cloud CX",
+      "url": "https://www.genesys.com/genesys-cloud",
+      "pricingUrl": "https://www.genesys.com/pricing",
+      "cat": "ccaas",
+      "desc": "All-in-one enterprise CCaaS with voice, digital channels, and workforce engagement.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Cloud CX 1",
+        "annualMonthly": 75,
+        "monthlyRate": 75,
+        "note": "CX 1 $75/user/mo annual; CX 2 $115/user/mo; CX 3 $155/user/mo; CX 4 $240/user/mo.",
+        "sourceUrl": "https://www.genesys.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "gladly-voice",
+      "name": "Gladly",
+      "url": "https://www.gladly.ai",
+      "pricingUrl": "https://www.gladly.ai",
+      "cat": "ccaas",
+      "desc": "People-centered customer service platform combining voice, SMS, and chat.",
+      "model": "quote"
+    },
+    {
+      "slug": "gong",
+      "name": "Gong",
+      "url": "https://www.gong.io",
+      "pricingUrl": "https://www.gong.io/pricing/",
+      "cat": "call-tracking",
+      "desc": "Revenue intelligence recording and analyzing B2B sales calls and emails.",
+      "model": "quote"
+    },
+    {
+      "slug": "goodcall",
+      "name": "Goodcall",
+      "url": "https://www.goodcall.com",
+      "pricingUrl": "https://www.goodcall.com/pricing",
+      "cat": "ccaas",
+      "desc": "AI answering agent built specifically for local businesses and phone lines.",
+      "model": "quote"
+    },
+    {
+      "slug": "google-voice-biz",
+      "name": "Google Voice",
+      "url": "https://workspace.google.com/products/voice/",
+      "pricingUrl": "https://workspace.google.com/products/voice/",
+      "cat": "voip-ucaas",
+      "desc": "Business phone numbers, voicemail transcription, and call forwarding for Google Workspace.",
+      "model": "quote"
+    },
+    {
+      "slug": "grain",
+      "name": "Grain",
+      "url": "https://grain.com",
+      "pricingUrl": "https://grain.com/pricing",
+      "cat": "call-tracking",
+      "desc": "Customer call recording, highlights, and CRM note sync for GTM teams.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Starter",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "note": "Free $0; Starter $15/seat/mo annual ($19 monthly); Business $29/$39.",
+        "sourceUrl": "https://grain.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "grasshopper",
+      "name": "Grasshopper",
+      "url": "https://grasshopper.com",
+      "pricingUrl": "https://grasshopper.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Virtual phone system with toll-free and local numbers for solo founders and small teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "homer",
+      "name": "HOMER",
+      "url": "https://github.com/sipcapture/homer",
+      "pricingUrl": "https://github.com/sipcapture/homer",
+      "cat": "oss-pbx",
+      "desc": "Open-source SIP and VoIP capture, monitoring, and troubleshooting platform.",
+      "model": "oss",
+      "repo": "sipcapture/homer",
+      "stars": 2038,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-19",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 repository.",
+        "sourceUrl": "https://github.com/sipcapture/homer",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "infobip",
+      "name": "Infobip",
+      "url": "https://www.infobip.com",
+      "pricingUrl": "https://www.infobip.com/pricing",
+      "cat": "voice-sip-api",
+      "desc": "Omnichannel enterprise communications API covering SMS, voice, and WhatsApp.",
+      "model": "quote"
+    },
+    {
+      "slug": "intermedia-unite",
+      "name": "Intermedia Unite",
+      "url": "https://www.intermedia.com/unite",
+      "pricingUrl": "https://www.intermedia.com/unite",
+      "cat": "voip-ucaas",
+      "desc": "Cloud PBX phone, video conferencing, and team chat with 99.999% SLA.",
+      "model": "quote"
+    },
+    {
+      "slug": "invoca",
+      "name": "Invoca",
+      "url": "https://www.invoca.com",
+      "pricingUrl": "https://www.invoca.com/pricing",
+      "cat": "call-tracking",
+      "desc": "Enterprise AI revenue execution and conversation intelligence for inbound calls.",
+      "model": "quote"
+    },
+    {
+      "slug": "jambonz",
+      "name": "jambonz",
+      "url": "https://github.com/jambonz/jambonz-feature-server",
+      "pricingUrl": "https://github.com/jambonz/jambonz-feature-server",
+      "cat": "oss-pbx",
+      "desc": "Open-source CPaaS alternative to Twilio for programmable voice and AI agents.",
+      "model": "oss",
+      "repo": "jambonz/jambonz-feature-server",
+      "stars": 105,
+      "license": "MIT",
+      "pushedAt": "2026-12-08",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/jambonz/jambonz-feature-server",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "janus-gateway",
+      "name": "Janus",
+      "url": "https://janus.conf.meetecho.com",
+      "pricingUrl": "https://github.com/meetecho/janus-gateway",
+      "cat": "oss-pbx",
+      "desc": "General-purpose open-source WebRTC and SIP gateway server.",
+      "model": "oss",
+      "repo": "meetecho/janus-gateway",
+      "stars": 9219,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/meetecho/janus-gateway",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "jasmin-sms",
+      "name": "Jasmin SMS Gateway",
+      "url": "https://github.com/jookies/jasmin",
+      "pricingUrl": "https://github.com/jookies/jasmin",
+      "cat": "business-sms",
+      "desc": "Open-source high-throughput SMS gateway supporting SMPP and HTTP APIs.",
+      "model": "oss",
+      "repo": "jookies/jasmin",
+      "stars": 1220,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-04-26",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 repository.",
+        "sourceUrl": "https://github.com/jookies/jasmin",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "jssip",
+      "name": "JsSIP",
+      "url": "https://jssip.net",
+      "pricingUrl": "https://github.com/versatica/JsSIP",
+      "cat": "voice-sip-api",
+      "desc": "JavaScript SIP library enabling browser-based VoIP calling over WebSocket.",
+      "model": "oss",
+      "repo": "versatica/JsSIP",
+      "stars": 2619,
+      "license": "MIT",
+      "pushedAt": "2026-12-19",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/versatica/JsSIP",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "justcall",
+      "name": "JustCall",
+      "url": "https://justcall.io",
+      "pricingUrl": "https://justcall.io/pricing-v1/",
+      "cat": "voip-ucaas",
+      "desc": "AI-powered business phone and SMS platform tailored for sales and support teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Team",
+        "annualMonthly": 29,
+        "monthlyRate": 39,
+        "note": "Team $29/user/mo annual (min 2 seats, save up to 29% annual); Pro $49/user/mo; Pro Plus $89/user/mo.",
+        "sourceUrl": "https://justcall.io/pricing-v1/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 2
+      }
+    },
+    {
+      "slug": "kaleyra",
+      "name": "Kaleyra",
+      "url": "https://www.kaleyra.com",
+      "pricingUrl": "https://www.kaleyra.com",
+      "cat": "voice-sip-api",
+      "desc": "Enterprise CPaaS providing global SMS, voice, and video communications.",
+      "model": "quote"
+    },
+    {
+      "slug": "kamailio",
+      "name": "Kamailio",
+      "url": "https://www.kamailio.org",
+      "pricingUrl": "https://github.com/kamailio/kamailio",
+      "cat": "oss-pbx",
+      "desc": "High-performance open-source SIP server capable of routing thousands of calls per second.",
+      "model": "oss",
+      "repo": "kamailio/kamailio",
+      "stars": 3029,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-2.0 repository.",
+        "sourceUrl": "https://github.com/kamailio/kamailio",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "kavkom",
+      "name": "Kavkom",
+      "url": "https://www.kavkom.com",
+      "pricingUrl": "https://www.kavkom.com/en/pricing/",
+      "cat": "ccaas",
+      "desc": "Cloud PBX and call center dialer with CRM integrations.",
+      "model": "quote"
+    },
+    {
+      "slug": "klaviyo-sms",
+      "name": "Klaviyo SMS",
+      "url": "https://www.klaviyo.com/sms-marketing",
+      "pricingUrl": "https://www.klaviyo.com/pricing",
+      "cat": "business-sms",
+      "desc": "Integrated email and SMS automation platform priced by active profiles and credits.",
+      "model": "quote"
+    },
+    {
+      "slug": "knowlarity",
+      "name": "Knowlarity",
+      "url": "https://www.knowlarity.com",
+      "pricingUrl": "https://www.knowlarity.com/pricing",
+      "cat": "ccaas",
+      "desc": "Cloud telephony, virtual numbers, and IVR solutions for growth businesses.",
+      "model": "quote"
+    },
+    {
+      "slug": "krispcall",
+      "name": "KrispCall",
+      "url": "https://krispcall.com",
+      "pricingUrl": "https://krispcall.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud telephony with unified callbox and virtual numbers across 100+ countries.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Essential",
+        "annualMonthly": 12,
+        "monthlyRate": 15,
+        "note": "Essential $12/user/mo annual (save $36/yr -> $15 monthly, up to 5 users); Standard $32/user/mo; includes 1 US/CA/UK number/user.",
+        "sourceUrl": "https://krispcall.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "line2",
+      "name": "Line2",
+      "url": "https://www.line2.com",
+      "pricingUrl": "https://www.line2.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Simple second business phone number and texting app for mobile teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Annual Unlimited",
+        "annualMonthly": 7.99,
+        "monthlyRate": 9.99,
+        "note": "Annual $7.99/mo (save 20% -> ~$9.99 monthly) for unlimited US/Canada talk & text.",
+        "sourceUrl": "https://www.line2.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "linphone",
+      "name": "Linphone",
+      "url": "https://linphone.org/",
+      "pricingUrl": "https://github.com/BelledonneCommunications/linphone-desktop",
+      "cat": "voice-sip-api",
+      "desc": "Cross-platform open-source SIP softphone for desktop and mobile teams.",
+      "model": "oss",
+      "repo": "BelledonneCommunications/linphone-desktop",
+      "stars": 527,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/BelledonneCommunications/linphone-desktop",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "liveagent-call",
+      "name": "LiveAgent Call Center",
+      "url": "https://www.liveagent.com/call-center-software/",
+      "pricingUrl": "https://www.liveagent.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Helpdesk suite with integrated cloud call center, IVR, and unlimited recordings.",
+      "model": "quote"
+    },
+    {
+      "slug": "livekit-agents",
+      "name": "LiveKit Agents",
+      "url": "https://docs.livekit.io/agents",
+      "pricingUrl": "https://github.com/livekit/agents",
+      "cat": "ccaas",
+      "desc": "Open-source framework for real-time voice AI phone and WebRTC agents.",
+      "model": "oss",
+      "repo": "livekit/agents",
+      "stars": 15893,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 repository.",
+        "sourceUrl": "https://github.com/livekit/agents",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "message-media",
+      "name": "Sinch MessageMedia",
+      "url": "https://messagemedia.com",
+      "pricingUrl": "https://messagemedia.com/us/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Business SMS gateway and API serving SMBs and enterprises globally.",
+      "model": "quote"
+    },
+    {
+      "slug": "messagedesk",
+      "name": "MessageDesk",
+      "url": "https://www.messagedesk.com",
+      "pricingUrl": "https://www.messagedesk.com/pricing",
+      "cat": "business-sms",
+      "desc": "Shared business texting inbox with automated reminders for small teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "messente",
+      "name": "Messente",
+      "url": "https://messente.com",
+      "pricingUrl": "https://messente.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Business SMS and PIN verification API across 190+ countries.",
+      "model": "quote"
+    },
+    {
+      "slug": "microsip",
+      "name": "Acrobits",
+      "url": "https://www.acrobits.net",
+      "pricingUrl": "https://www.acrobits.net/groundwire/",
+      "cat": "voice-sip-api",
+      "desc": "Mobile SIP softphone apps and white-label UCaaS dialers.",
+      "model": "quote"
+    },
+    {
+      "slug": "mobile-text-alerts",
+      "name": "Mobile Text Alerts",
+      "url": "https://mobile-text-alerts.com",
+      "pricingUrl": "https://mobile-text-alerts.com/pricing",
+      "cat": "business-sms",
+      "desc": "Bulk SMS alert and marketing platform with API and drip workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "modjo",
+      "name": "Modjo",
+      "url": "https://www.modjo.ai",
+      "pricingUrl": "https://www.modjo.ai/pricing",
+      "cat": "call-tracking",
+      "desc": "European conversation intelligence platform for sales coaching and QA.",
+      "model": "quote"
+    },
+    {
+      "slug": "mojo-dialer",
+      "name": "Mojo Dialer",
+      "url": "https://www.mojosells.com",
+      "pricingUrl": "https://www.mojosells.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Multi-line outbound sales dialer built for real estate and SMB prospecting.",
+      "model": "quote"
+    },
+    {
+      "slug": "mycountrymobile",
+      "name": "MyCountryMobile",
+      "url": "https://www.mycountrymobile.com",
+      "pricingUrl": "https://www.mycountrymobile.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Global VoIP, virtual DID numbers, and wholesale voice solutions.",
+      "model": "quote"
+    },
+    {
+      "slug": "net2phone",
+      "name": "net2phone",
+      "url": "https://www.net2phone.com",
+      "pricingUrl": "https://www.net2phone.com/plans-pricing",
+      "cat": "voip-ucaas",
+      "desc": "Global VoIP business phone service with unlimited domestic and international plans.",
+      "model": "quote"
+    },
+    {
+      "slug": "nextiva",
+      "name": "Nextiva",
+      "url": "https://www.nextiva.com",
+      "pricingUrl": "https://www.nextiva.com/voip-plans",
+      "cat": "voip-ucaas",
+      "desc": "Unified business VoIP, customer experience, and team collaboration suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "nice-cxone",
+      "name": "NICE CXone",
+      "url": "https://www.nice.com/products/cxone",
+      "pricingUrl": "https://www.nice.com/products/cxone",
+      "cat": "ccaas",
+      "desc": "Enterprise omnichannel contact center and AI quality management suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "nimbata",
+      "name": "Nimbata",
+      "url": "https://www.nimbata.com",
+      "pricingUrl": "https://www.nimbata.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Pay-per-answered-call tracking and analytics for marketing teams.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_number_band",
+        "planName": "Pro (+ usage)",
+        "annualMonthly": 35,
+        "monthlyRate": 39,
+        "note": "Entry $0 + usage; Pro $35/mo annual ($39 monthly) + usage for DNI and AI tagging.",
+        "sourceUrl": "https://www.nimbata.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "freeTier": true,
+        "bands": [
+          {
+            "upTo": 2,
+            "annualMonthly": 0,
+            "monthlyRate": 0
+          },
+          {
+            "upTo": 10,
+            "annualMonthly": 35,
+            "monthlyRate": 39
+          },
+          {
+            "upTo": 999,
+            "annualMonthly": 89,
+            "monthlyRate": 99
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nooks",
+      "name": "Nooks",
+      "url": "https://www.nooks.ai",
+      "pricingUrl": "https://www.nooks.ai",
+      "cat": "ccaas",
+      "desc": "AI parallel dialer and virtual sales floor for high-velocity SDR teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "ooma-office",
+      "name": "Ooma Office",
+      "url": "https://www.ooma.com/office/",
+      "pricingUrl": "https://www.ooma.com/office/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "SMB VoIP service with virtual receptionist, ring groups, and optional desk phones.",
+      "model": "quote"
+    },
+    {
+      "slug": "openline-dialer",
+      "name": "Kixie",
+      "url": "https://www.kixie.com",
+      "pricingUrl": "https://www.kixie.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Sales engagement phone system with multi-line power dialer and local presence.",
+      "model": "quote"
+    },
+    {
+      "slug": "opensips",
+      "name": "OpenSIPS",
+      "url": "https://opensips.org",
+      "pricingUrl": "https://github.com/OpenSIPS/opensips",
+      "cat": "oss-pbx",
+      "desc": "Multi-functional open-source SIP proxy, SBC, and load balancer.",
+      "model": "oss",
+      "repo": "OpenSIPS/opensips",
+      "stars": 1561,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-2.0 repository.",
+        "sourceUrl": "https://github.com/OpenSIPS/opensips",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "orum",
+      "name": "Orum",
+      "url": "https://www.orum.com",
+      "pricingUrl": "https://www.orum.com/pricing",
+      "cat": "ccaas",
+      "desc": "Parallel AI live-conversation dialer for outbound B2B sales floors.",
+      "model": "quote"
+    },
+    {
+      "slug": "phonexa",
+      "name": "Phonexa",
+      "url": "https://phonexa.com",
+      "pricingUrl": "https://phonexa.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Performance marketing suite with Call Logic call tracking and distribution.",
+      "model": "quote"
+    },
+    {
+      "slug": "pipecat",
+      "name": "Pipecat",
+      "url": "https://pipecat.ai",
+      "pricingUrl": "https://github.com/pipecat-ai/pipecat",
+      "cat": "ccaas",
+      "desc": "Open-source Python framework for real-time voice and conversational AI agents.",
+      "model": "oss",
+      "repo": "pipecat-ai/pipecat",
+      "stars": 17962,
+      "license": "BSD-2-Clause",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "BSD-2-Clause",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted BSD-2-Clause repository.",
+        "sourceUrl": "https://github.com/pipecat-ai/pipecat",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "pjsip",
+      "name": "PJSIP",
+      "url": "https://github.com/pjsip/pjproject",
+      "pricingUrl": "https://github.com/pjsip/pjproject",
+      "cat": "voice-sip-api",
+      "desc": "Open-source SIP, SDP, RTP, and multimedia communications stack in C.",
+      "model": "oss",
+      "repo": "pjsip/pjproject",
+      "stars": 2723,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-2.0 repository.",
+        "sourceUrl": "https://github.com/pjsip/pjproject",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "playsms",
+      "name": "playSMS",
+      "url": "https://www.playsms.org",
+      "pricingUrl": "https://github.com/playsms/playsms",
+      "cat": "business-sms",
+      "desc": "Open-source web portal for multi-gateway SMS management and bulk messaging.",
+      "model": "oss",
+      "repo": "playsms/playsms",
+      "stars": 898,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-07-08",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/playsms/playsms",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "plivo",
+      "name": "Plivo",
+      "url": "https://www.plivo.com",
+      "pricingUrl": "https://www.plivo.com/voice/pricing/us/",
+      "cat": "voice-sip-api",
+      "desc": "Cloud communications API for voice calls, SMS, and SIP trunking.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "US Voice API",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "US Local outbound $0.0115/min, inbound $0.0055/min; SIP/Browser $0.0033/min; DID ~$0.50/mo.",
+        "sourceUrl": "https://www.plivo.com/voice/pricing/us/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0.5,
+        "perMinuteRate": 0.0115
+      }
+    },
+    {
+      "slug": "podium",
+      "name": "Podium",
+      "url": "https://www.podium.com",
+      "pricingUrl": "https://www.podium.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Lead conversion, webchat, and SMS messaging built for local businesses.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Core",
+        "annualMonthly": 399,
+        "monthlyRate": 399,
+        "note": "Core $399/mo USD (lead conversion, reviews, SMS inbox); Pro $599/mo USD.",
+        "sourceUrl": "https://www.podium.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "polyai",
+      "name": "PolyAI",
+      "url": "https://poly.ai",
+      "pricingUrl": "https://poly.ai",
+      "cat": "ccaas",
+      "desc": "Enterprise voice assistants for complex inbound call center automation.",
+      "model": "quote"
+    },
+    {
+      "slug": "postscript",
+      "name": "Postscript",
+      "url": "https://postscript.io",
+      "pricingUrl": "https://postscript.io/pricing",
+      "cat": "business-sms",
+      "desc": "Shopify-focused SMS marketing platform with tiered message pricing.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Starter ($49 min)",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Starter $0/mo platform + $49 min spend ($0.009/SMS, $0.045/MMS + carrier fees); Growth $100/mo; Pro $500/mo.",
+        "sourceUrl": "https://postscript.io/pricing",
+        "verifiedDate": "2026-12-21",
+        "freeTier": true,
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 49,
+            "monthlyRate": 49
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 49,
+            "monthlyRate": 49
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 100,
+            "monthlyRate": 100
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 500,
+            "monthlyRate": 500
+          }
+        ]
+      }
+    },
+    {
+      "slug": "quo-openphone",
+      "name": "Quo (OpenPhone)",
+      "url": "https://www.quo.com",
+      "pricingUrl": "https://www.quo.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Modern shared business phone, SMS, and AI call summaries for startups and SMBs.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Starter",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "note": "Starter $15/user/mo annual ($180/yr, save $48/yr -> $19 monthly); Business $23/user/mo; Scale $35/user/mo; 1 number per user included.",
+        "sourceUrl": "https://www.quo.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "quo-phone-burner",
+      "name": "PhoneBurner",
+      "url": "https://www.phoneburner.com",
+      "pricingUrl": "https://www.phoneburner.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Delay-free power dialer and outbound calling software for sales reps.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Standard",
+        "annualMonthly": 140,
+        "monthlyRate": 165,
+        "note": "Standard $140/user/mo annual ($165 monthly); Professional $165/$195; Premium $183/$215.",
+        "sourceUrl": "https://www.phoneburner.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "readymode",
+      "name": "ReadyMode",
+      "url": "https://www.readymode.com",
+      "pricingUrl": "https://www.readymode.com/pricing/",
+      "cat": "ccaas",
+      "desc": "All-in-one predictive dialer and cloud call center platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "respond-io",
+      "name": "respond.io",
+      "url": "https://respond.io",
+      "pricingUrl": "https://respond.io/pricing",
+      "cat": "business-sms",
+      "desc": "Business messaging platform for WhatsApp, SMS, VoIP, and AI agents.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Starter",
+        "annualMonthly": 79,
+        "monthlyRate": 99,
+        "note": "Starter $79/mo annual ($948/yr, $99 monthly -> $1,188/yr); Growth $159/mo; Advanced $279/mo.",
+        "sourceUrl": "https://respond.io/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "response-tap",
+      "name": "Infinity",
+      "url": "https://www.infinity.co",
+      "pricingUrl": "https://www.infinity.co/pricing",
+      "cat": "call-tracking",
+      "desc": "Enterprise call tracking and conversation analytics for omnichannel brands.",
+      "model": "quote"
+    },
+    {
+      "slug": "retell-ai",
+      "name": "Retell AI",
+      "url": "https://www.retellai.com",
+      "pricingUrl": "https://www.retellai.com/pricing",
+      "cat": "ccaas",
+      "desc": "Pay-per-minute conversational AI voice agents for phone automation.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "Pay as you go AI Voice",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "AI voice agents $0.07-$0.44/min pay-as-you-go (baseline modeled at $0.12/min x 300 mins/seat).",
+        "sourceUrl": "https://www.retellai.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 2,
+        "perMinuteRate": 0.12
+      }
+    },
+    {
+      "slug": "retreaver",
+      "name": "Retreaver",
+      "url": "https://retreaver.com",
+      "pricingUrl": "https://retreaver.com/pricing",
+      "cat": "call-tracking",
+      "desc": "Enterprise call routing and attribution engine for high-volume lead buyers.",
+      "model": "quote"
+    },
+    {
+      "slug": "ring-by-name",
+      "name": "RingByName",
+      "url": "https://www.ringbyname.com",
+      "pricingUrl": "https://www.ringbyname.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud business phone system with CRM screen pops and IVR routing.",
+      "model": "quote"
+    },
+    {
+      "slug": "ring-cloud-api",
+      "name": "Plivo SMS API",
+      "url": "https://www.plivo.com/sms/",
+      "pricingUrl": "https://www.plivo.com/sms/pricing/us/",
+      "cat": "voice-sip-api",
+      "desc": "High-deliverability programmable SMS API for alerts and 2FA.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "US SMS API",
+        "annualMonthly": 4.35,
+        "monthlyRate": 4.35,
+        "note": "US Long Code $0.0077/SMS, Toll-Free $0.0079/SMS; DID ~$0.50/mo.",
+        "sourceUrl": "https://www.plivo.com/sms/pricing/us/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 4.35,
+            "monthlyRate": 4.35
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 19.75,
+            "monthlyRate": 19.75
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 77.5,
+            "monthlyRate": 77.5
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 385.5,
+            "monthlyRate": 385.5
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ringba",
+      "name": "Ringba",
+      "url": "https://www.ringba.com",
+      "pricingUrl": "https://www.ringba.com/pricing",
+      "cat": "call-tracking",
+      "desc": "Real-time call tracking, routing, and bidding for pay-per-call networks.",
+      "model": "quote"
+    },
+    {
+      "slug": "ringcentral",
+      "name": "RingCentral",
+      "url": "https://www.ringcentral.com",
+      "pricingUrl": "https://www.ringcentral.com/office/plansandpricing.html",
+      "cat": "voip-ucaas",
+      "desc": "Enterprise cloud phone, video, messaging, and RingEX communications suite.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Core (RingEX)",
+        "annualMonthly": 20,
+        "monthlyRate": 30,
+        "note": "Core $20/user/mo annual ($30 monthly); Advanced $25/$35; Ultra $35/$45 USD.",
+        "sourceUrl": "https://www.ringcentral.com/pricing/business-phone",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "ringover",
+      "name": "Ringover",
+      "url": "https://www.ringover.com",
+      "pricingUrl": "https://www.ringover.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Unlimited cloud calling, SMS, and video for sales and recruitment teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Smart",
+        "annualMonthly": 19,
+        "monthlyRate": 29,
+        "note": "Smart $19/user/mo annual ($29 monthly, min 3 users); Business & Advanced tiers with unlimited international calling.",
+        "sourceUrl": "https://www.ringover.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 3
+      }
+    },
+    {
+      "slug": "routemobile",
+      "name": "Route Mobile",
+      "url": "https://routemobile.com",
+      "pricingUrl": "https://routemobile.com",
+      "cat": "voice-sip-api",
+      "desc": "Global cloud communications API for enterprise messaging and voice.",
+      "model": "quote"
+    },
+    {
+      "slug": "rtpengine",
+      "name": "rtpengine",
+      "url": "https://github.com/sipwise/rtpengine",
+      "pricingUrl": "https://github.com/sipwise/rtpengine",
+      "cat": "oss-pbx",
+      "desc": "Kernel-space RTP/SRTP media proxy for Kamailio and OpenSIPS clusters.",
+      "model": "oss",
+      "repo": "sipwise/rtpengine",
+      "stars": 1017,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/sipwise/rtpengine",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "ruby-reception",
+      "name": "Ruby",
+      "url": "https://www.ruby.com",
+      "pricingUrl": "https://www.ruby.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Live virtual receptionist and answering service for small businesses.",
+      "model": "quote"
+    },
+    {
+      "slug": "ruler-analytics",
+      "name": "Ruler Analytics",
+      "url": "https://www.ruleranalytics.com",
+      "pricingUrl": "https://www.ruleranalytics.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Marketing attribution tracking phone calls, forms, and closed revenue.",
+      "model": "quote"
+    },
+    {
+      "slug": "sakari",
+      "name": "Sakari",
+      "url": "https://sakari.io",
+      "pricingUrl": "https://sakari.io/pricing/",
+      "cat": "business-sms",
+      "desc": "Global SMS messaging platform with CRM integrations and usage-based plans.",
+      "model": "quote"
+    },
+    {
+      "slug": "salesmsg",
+      "name": "Salesmsg",
+      "url": "https://www.salesmsg.com",
+      "pricingUrl": "https://www.salesmsg.com/pricing",
+      "cat": "business-sms",
+      "desc": "Two-way business SMS and calling built for HubSpot and Salesforce teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "sangoma-biz",
+      "name": "Sangoma",
+      "url": "https://www.sangoma.com",
+      "pricingUrl": "https://www.sangoma.com/cloud-phone-system/",
+      "cat": "voip-ucaas",
+      "desc": "Business cloud phone, SIP trunking, and commercial FreePBX appliances.",
+      "model": "quote"
+    },
+    {
+      "slug": "sideline",
+      "name": "Sideline",
+      "url": "https://www.sideline.com",
+      "pricingUrl": "https://www.sideline.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Carrier-grade second phone number and team SMS inbox for small businesses.",
+      "model": "quote"
+    },
+    {
+      "slug": "signalmash",
+      "name": "TrueDialog",
+      "url": "https://www.truedialog.com",
+      "pricingUrl": "https://www.truedialog.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Enterprise direct-carrier SMS platform built for higher ed and B2C brands.",
+      "model": "quote"
+    },
+    {
+      "slug": "signalwire",
+      "name": "SignalWire",
+      "url": "https://signalwire.com",
+      "pricingUrl": "https://signalwire.com/pricing",
+      "cat": "voice-sip-api",
+      "desc": "Low-latency programmable voice, SIP, and AI agent API from FreeSWITCH creators.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "AI Agent Runtime",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "All-in AI Agent Runtime $0.16/min (~$0.163-$0.168/min SIP/PSTN with STT, LLM & TTS included).",
+        "sourceUrl": "https://signalwire.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1,
+        "perMinuteRate": 0.16
+      }
+    },
+    {
+      "slug": "simpletexting",
+      "name": "SimpleTexting",
+      "url": "https://simpletexting.com",
+      "pricingUrl": "https://simpletexting.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Two-way business texting and SMS marketing platform with volume credit tiers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "500-50k credits",
+        "annualMonthly": 33.2,
+        "monthlyRate": 41.5,
+        "note": "500 texts/mo: $33.20/mo annual ($398.40/yr, $23.20 credits + $10 local number; $4 one-time registration); extra credits 5.5c.",
+        "sourceUrl": "https://simpletexting.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 33.2,
+            "monthlyRate": 41.5
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 89,
+            "monthlyRate": 109
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 229,
+            "monthlyRate": 279
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 799,
+            "monthlyRate": 949
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sinch",
+      "name": "Sinch",
+      "url": "https://www.sinch.com",
+      "pricingUrl": "https://www.sinch.com/pricing/voice/",
+      "cat": "voice-sip-api",
+      "desc": "Enterprise messaging, voice, and verification APIs across global carriers.",
+      "model": "quote"
+    },
+    {
+      "slug": "sip-trunk",
+      "name": "SIPTRUNK",
+      "url": "https://www.siptrunk.com",
+      "pricingUrl": "https://www.siptrunk.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Elastic business SIP trunking built for Asterisk, FreePBX, and 3CX.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "DID & Trunk Base",
+        "annualMonthly": 24.95,
+        "monthlyRate": 24.95,
+        "note": "Unlimited SIP trunk from $24.95/channel/mo; Standard DID $1.00/mo; Enhanced DID $2.50/mo; Toll-free $2.95/mo.",
+        "sourceUrl": "https://www.siptrunk.com/sip-trunk-pricing/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1.0
+      }
+    },
+    {
+      "slug": "sip-us",
+      "name": "SIP.US",
+      "url": "https://www.sip.us",
+      "pricingUrl": "https://www.sip.us/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Unlimited SIP trunk channels with instant provisioning and E911 support.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Unlimited SIP Channel",
+        "annualMonthly": 19.99,
+        "monthlyRate": 19.99,
+        "note": "$19.99/channel/mo (US48 & Canada unlimited); Standard DID $1.00/mo; Toll-free DID $2.95/mo.",
+        "sourceUrl": "https://www.sip.us/pricing/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1.0
+      }
+    },
+    {
+      "slug": "sipgate",
+      "name": "sipgate",
+      "url": "https://www.sipgate.co.uk",
+      "pricingUrl": "https://www.sipgate.co.uk/pricing",
+      "cat": "voip-ucaas",
+      "desc": "European business VoIP, mobile SIM integration, and cloud PBX.",
+      "model": "quote"
+    },
+    {
+      "slug": "sipjs",
+      "name": "SIP.js",
+      "url": "https://sipjs.com",
+      "pricingUrl": "https://github.com/onsip/SIP.js",
+      "cat": "voice-sip-api",
+      "desc": "Browser SIP signaling library for building web softphones and click-to-call.",
+      "model": "oss",
+      "repo": "onsip/SIP.js",
+      "stars": 2111,
+      "license": "MIT",
+      "pushedAt": "2026-06-15",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT repository.",
+        "sourceUrl": "https://github.com/onsip/SIP.js",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "skyetel",
+      "name": "Skyetel",
+      "url": "https://skyetel.com",
+      "pricingUrl": "https://skyetel.com/pricing/",
+      "cat": "voice-sip-api",
+      "desc": "Redundant business SIP trunking built for Asterisk, FreePBX, and 3CX.",
+      "model": "quote"
+    },
+    {
+      "slug": "slicktext",
+      "name": "SlickText",
+      "url": "https://www.slicktext.com",
+      "pricingUrl": "https://www.slicktext.com/pricing/",
+      "cat": "business-sms",
+      "desc": "SMS marketing, workflows, and loyalty texting with rollover credits.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Starter 500-50k",
+        "annualMonthly": 24.17,
+        "monthlyRate": 29,
+        "note": "500 credits $29/mo; 1k $49; 2k $79; 3.5k $129; 5k $169; 10k $319; 25k $579; 50k $939 (2 mo free yearly).",
+        "sourceUrl": "https://www.slicktext.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 24.17,
+            "monthlyRate": 29
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 107.5,
+            "monthlyRate": 129
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 265.83,
+            "monthlyRate": 319
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 782.5,
+            "monthlyRate": 939
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sms-api",
+      "name": "SMSAPI",
+      "url": "https://www.smsapi.com",
+      "pricingUrl": "https://www.smsapi.com/en/sms-pricing",
+      "cat": "business-sms",
+      "desc": "European bulk SMS, MMS, and short-link gateway with REST API.",
+      "model": "quote"
+    },
+    {
+      "slug": "sngrep",
+      "name": "sngrep",
+      "url": "https://github.com/irontec/sngrep",
+      "pricingUrl": "https://github.com/irontec/sngrep",
+      "cat": "oss-pbx",
+      "desc": "Terminal SIP packet capture and call-flow debugging tool for VoIP admins.",
+      "model": "oss",
+      "repo": "irontec/sngrep",
+      "stars": 1219,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-16",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 repository.",
+        "sourceUrl": "https://github.com/irontec/sngrep",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "sonetel",
+      "name": "Sonetel",
+      "url": "https://sonetel.com",
+      "pricingUrl": "https://sonetel.com/en/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Low-cost global virtual phone numbers and AI call handling for small businesses.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Premium",
+        "annualMonthly": 9.95,
+        "monthlyRate": 9.95,
+        "note": "Basic $0 free; Premium $9.95/user/mo (1 number included); Business $29.95/user/mo (5 numbers included).",
+        "sourceUrl": "https://sonetel.com/en/prices/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "synthflow",
+      "name": "Synthflow",
+      "url": "https://synthflow.ai",
+      "pricingUrl": "https://synthflow.ai/pricing",
+      "cat": "ccaas",
+      "desc": "No-code AI phone agent builder with minute-based voice pricing.",
+      "model": "quote"
+    },
+    {
+      "slug": "talkdesk",
+      "name": "Talkdesk",
+      "url": "https://www.talkdesk.com",
+      "pricingUrl": "https://www.talkdesk.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Enterprise cloud contact center platform with AI agents and industry workflows.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "CX Cloud Digital",
+        "annualMonthly": 85,
+        "monthlyRate": 85,
+        "note": "Digital Essentials $85/user/mo; Voice Essentials $105/user/mo; Elite $165/user/mo.",
+        "sourceUrl": "https://www.talkdesk.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "talkroute",
+      "name": "Talkroute",
+      "url": "https://talkroute.com",
+      "pricingUrl": "https://talkroute.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Virtual phone system with call queues, menus, and SMS for small offices.",
+      "model": "quote"
+    },
+    {
+      "slug": "teams-phone",
+      "name": "Microsoft Teams Phone",
+      "url": "https://www.microsoft.com/en-us/microsoft-teams/microsoft-teams-phone",
+      "pricingUrl": "https://www.microsoft.com/en-us/microsoft-teams/microsoft-teams-phone#Plans-and-pricing",
+      "cat": "voip-ucaas",
+      "desc": "Cloud PBX and PSTN calling inside Microsoft 365 Teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Teams Phone Standard",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "note": "Teams Phone Standard $10/user/mo annual add-on (requires M365 license); Calling Plans from $13-$34/user/mo.",
+        "sourceUrl": "https://www.microsoft.com/en-us/microsoft-teams/microsoft-teams-phone#Plans-and-pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "telia-carrier",
+      "name": "46elks",
+      "url": "https://46elks.com",
+      "pricingUrl": "https://46elks.com/pricing",
+      "cat": "voice-sip-api",
+      "desc": "Nordic and European developer API for SMS, MMS, and voice calls.",
+      "model": "quote"
+    },
+    {
+      "slug": "telnyx",
+      "name": "Telnyx",
+      "url": "https://telnyx.com",
+      "pricingUrl": "https://telnyx.com/pricing/call-control",
+      "cat": "voice-sip-api",
+      "desc": "Private global IP network for SIP trunking, voice API, and programmable SMS.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "Call Control & SIP",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Voice API from $0.002/min + SIP trunk $0.005/min out, $0.003/min in (~$0.007/min blended).",
+        "sourceUrl": "https://telnyx.com/pricing/voice-api",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1,
+        "perMinuteRate": 0.007
+      }
+    },
+    {
+      "slug": "telnyx-sms",
+      "name": "Telnyx SMS",
+      "url": "https://telnyx.com/products/sms-api",
+      "pricingUrl": "https://telnyx.com/pricing/messaging",
+      "cat": "voice-sip-api",
+      "desc": "Programmable A2P 10DLC SMS and MMS API running on Telnyx private backbone.",
+      "model": "quote"
+    },
+    {
+      "slug": "telzio",
+      "name": "Telzio",
+      "url": "https://telzio.com",
+      "pricingUrl": "https://telzio.com/pricing",
+      "cat": "voip-ucaas",
+      "desc": "Unlimited-user business VoIP phone system billed by call minutes.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Unlimited Users Base",
+        "annualMonthly": 198,
+        "monthlyRate": 198,
+        "note": "Unlimited users $198/mo base + usage; local numbers from $1/mo, toll-free from $5/mo, E911 $1/mo.",
+        "sourceUrl": "https://telzio.com/prices",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1
+      }
+    },
+    {
+      "slug": "textbee",
+      "name": "TextBee",
+      "url": "https://textbee.dev",
+      "pricingUrl": "https://github.com/textbee/textbee",
+      "cat": "business-sms",
+      "desc": "Open-source SMS gateway using Android devices and REST APIs.",
+      "model": "oss",
+      "repo": "vernu/textbee",
+      "stars": 3461,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 repository.",
+        "sourceUrl": "https://github.com/textbee/textbee",
+        "verifiedDate": "2026-12-21"
+      }
+    },
+    {
+      "slug": "textedly",
+      "name": "Textedly",
+      "url": "https://www.textedly.com",
+      "pricingUrl": "https://www.textedly.com/pricing/",
+      "cat": "business-sms",
+      "desc": "SMS and MMS marketing platform with built-in free incoming messages.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Basic 500/600",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "Basic 500 msgs/mo $29/mo ($348/yr -> 600 msgs); scales $49, $79, $125, $169, $299, $420, $599.",
+        "sourceUrl": "https://www.textedly.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 29,
+            "monthlyRate": 29
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 79,
+            "monthlyRate": 79
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 169,
+            "monthlyRate": 169
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 420,
+            "monthlyRate": 420
+          }
+        ]
+      }
+    },
+    {
+      "slug": "textline",
+      "name": "Textline",
+      "url": "https://www.textline.com",
+      "pricingUrl": "https://www.textline.com/pricing",
+      "cat": "business-sms",
+      "desc": "HIPAA-ready business SMS platform built for customer support teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "textmagic",
+      "name": "TextMagic",
+      "url": "https://www.textmagic.com",
+      "pricingUrl": "https://www.textmagic.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Pay-as-you-go business text messaging for alerts, reminders, and two-way chat.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Pay-as-you-go SMS",
+        "annualMonthly": 34.5,
+        "monthlyRate": 34.5,
+        "note": "US SMS $0.049/SMS (1,000 SMS = $49) + $10/mo toll-free number; free incoming/verification.",
+        "sourceUrl": "https://www.textmagic.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 34.5,
+            "monthlyRate": 34.5
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 132.5,
+            "monthlyRate": 132.5
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 500,
+            "monthlyRate": 500
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 2460,
+            "monthlyRate": 2460
+          }
+        ]
+      }
+    },
+    {
+      "slug": "textrequest",
+      "name": "Text Request",
+      "url": "https://www.textrequest.com",
+      "pricingUrl": "https://www.textrequest.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Business texting platform with shared inboxes and Google review requests.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_sms_band",
+        "planName": "Basic 1k-10k+",
+        "annualMonthly": 59.99,
+        "monthlyRate": 59.99,
+        "note": "Basic $59.99/mo ($47.99 promo, 1,000 texts, $0.058 extra); Starter $145 ($116 promo); Corporate $295; $575.",
+        "sourceUrl": "https://www.textrequest.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 500,
+            "annualMonthly": 59.99,
+            "monthlyRate": 59.99
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 145,
+            "monthlyRate": 145
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 295,
+            "monthlyRate": 295
+          },
+          {
+            "upTo": 999999,
+            "annualMonthly": 575,
+            "monthlyRate": 575
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tldv",
+      "name": "tl;dv",
+      "url": "https://tldv.io",
+      "pricingUrl": "https://tldv.io/pricing/",
+      "cat": "call-tracking",
+      "desc": "AI meeting recorder with multi-call reporting and CRM automation.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Pro",
+        "annualMonthly": 18,
+        "monthlyRate": 18,
+        "note": "Free $0; Pro $18/seat/mo annual; Business $29/seat/mo annual (up to 40% off annual).",
+        "sourceUrl": "https://tldv.io/app/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "trackdrive",
+      "name": "TrackDrive",
+      "url": "https://trackdrive.com",
+      "pricingUrl": "https://trackdrive.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Pay-per-call routing, IVR, and lead-to-call automation platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "trellus",
+      "name": "Trellus",
+      "url": "https://www.trellus.ai",
+      "pricingUrl": "https://www.trellus.ai/pricing",
+      "cat": "ccaas",
+      "desc": "In-browser parallel dialer and live call coaching overlay for CRMs.",
+      "model": "quote"
+    },
+    {
+      "slug": "trengo-voice",
+      "name": "Trengo",
+      "url": "https://trengo.com",
+      "pricingUrl": "https://trengo.com/pricing",
+      "cat": "business-sms",
+      "desc": "Omnichannel customer inbox unifying WhatsApp, SMS, voice, and email.",
+      "model": "quote"
+    },
+    {
+      "slug": "trumpia",
+      "name": "Trumpia",
+      "url": "https://www.trumpia.com",
+      "pricingUrl": "https://www.trumpia.com/pricing",
+      "cat": "business-sms",
+      "desc": "Automated SMS workflow engine for enterprises and franchise brands.",
+      "model": "quote"
+    },
+    {
+      "slug": "twilio",
+      "name": "Twilio",
+      "url": "https://www.twilio.com",
+      "pricingUrl": "https://www.twilio.com/en-us/voice/pricing/us",
+      "cat": "voice-sip-api",
+      "desc": "Programmable voice, SMS, Verify, and elastic SIP trunking API platform.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "US Local Voice API",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Local outbound $0.0140/min, inbound $0.0085/min; Browser/app $0.0040/min; DID ~$1.15/mo ($15 free trial).",
+        "sourceUrl": "https://www.twilio.com/en-us/voice/pricing/us",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1.15,
+        "perMinuteRate": 0.014,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "twilio-flex",
+      "name": "Twilio Flex",
+      "url": "https://www.twilio.com/en-us/flex",
+      "pricingUrl": "https://www.twilio.com/en-us/flex/pricing",
+      "cat": "ccaas",
+      "desc": "Programmable cloud contact center billed per active user seat or hour.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Named User",
+        "annualMonthly": 150,
+        "monthlyRate": 150,
+        "note": "Free trial 30 active user-months; Named User $150/user/mo or $1/active user-hour (starting $35 MAU tier).",
+        "sourceUrl": "https://www.twilio.com/en-us/flex/pricing",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1,
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "twilio-messaging",
+      "name": "Twilio SMS API",
+      "url": "https://www.twilio.com/en-us/messaging",
+      "pricingUrl": "https://www.twilio.com/en-us/sms/pricing/us",
+      "cat": "voice-sip-api",
+      "desc": "Programmable global SMS, MMS, and WhatsApp messaging APIs.",
+      "model": "quote"
+    },
+    {
+      "slug": "unitel-voice",
+      "name": "Unitel Voice",
+      "url": "https://www.unitelvoice.com",
+      "pricingUrl": "https://www.unitelvoice.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Virtual business phone system designed for entrepreneurs and startups.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Team (Unlimited Users)",
+        "annualMonthly": 19.99,
+        "monthlyRate": 19.99,
+        "note": "Solo $9.99/mo (1 user); Team $19.99/mo (unlimited users); Office $29.99/mo (3 desk users).",
+        "sourceUrl": "https://signup.unitelvoice.com/pick-plan",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "upland-incontact",
+      "name": "Ujet",
+      "url": "https://ujet.cx",
+      "pricingUrl": "https://ujet.cx/pricing/",
+      "cat": "ccaas",
+      "desc": "AI-powered mobile-first CCaaS built for Google Cloud and CRM ecosystems.",
+      "model": "quote"
+    },
+    {
+      "slug": "vanilla-soft",
+      "name": "VanillaSoft",
+      "url": "https://www.vanillasoft.com",
+      "pricingUrl": "https://www.vanillasoft.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Queue-based sales engagement and auto-dialer platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "vapi",
+      "name": "Vapi",
+      "url": "https://vapi.ai",
+      "pricingUrl": "https://vapi.ai/pricing",
+      "cat": "ccaas",
+      "desc": "Developer platform for low-latency AI voice agents over PSTN and SIP.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "Composable Voice AI",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Deepgram ~$0.01/min + LLM $0.008-$0.045/min + ElevenLabs ~$0.02/min + platform ~$0.05/min (~$0.10/min est.).",
+        "sourceUrl": "https://vapi.ai/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 2,
+        "perMinuteRate": 0.1
+      }
+    },
+    {
+      "slug": "vicihost",
+      "name": "VICIdial",
+      "url": "https://www.vicidial.com",
+      "pricingUrl": "https://www.vicidial.com",
+      "cat": "ccaas",
+      "desc": "Open-source-backed enterprise contact center suite and hosted dialer.",
+      "model": "quote"
+    },
+    {
+      "slug": "voximplant",
+      "name": "Voximplant",
+      "url": "https://voximplant.com",
+      "pricingUrl": "https://voximplant.com/pricing",
+      "cat": "voice-sip-api",
+      "desc": "Serverless voice, SIP, and AI call automation platform for developers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_minute_usage",
+        "planName": "US Voice / AI",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "US landline/mobile voice from $0.017/min; cloud signaling & AI voice runtime billed per usage.",
+        "sourceUrl": "https://voximplant.com/pricing",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 1.5,
+        "perMinuteRate": 0.017
+      }
+    },
+    {
+      "slug": "weaveline",
+      "name": "Weave",
+      "url": "https://www.getweave.com",
+      "pricingUrl": "https://www.getweave.com/pricing/",
+      "cat": "voip-ucaas",
+      "desc": "Unified phone, texting, and scheduling suite for local SMB offices.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_team",
+        "planName": "Base Plan",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Base Plan starts at $199/mo; Coordinate bundle $149/mo.",
+        "sourceUrl": "https://www.getweave.com/plans/",
+        "verifiedDate": "2026-12-21",
+        "perNumberMonthly": 0
+      }
+    },
+    {
+      "slug": "whatconverts",
+      "name": "WhatConverts",
+      "url": "https://www.whatconverts.com",
+      "pricingUrl": "https://www.whatconverts.com/pricing/",
+      "cat": "call-tracking",
+      "desc": "Lead tracking platform unifying phone calls, forms, and chats by ad source.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_number_band",
+        "planName": "Call Tracking",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "note": "Single Account $40/mo annual ($480/yr, includes $30/mo usage credit).",
+        "sourceUrl": "https://www.whatconverts.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "bands": [
+          {
+            "upTo": 5,
+            "annualMonthly": 40,
+            "monthlyRate": 40
+          },
+          {
+            "upTo": 15,
+            "annualMonthly": 60,
+            "monthlyRate": 60
+          },
+          {
+            "upTo": 999,
+            "annualMonthly": 100,
+            "monthlyRate": 100
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yeastar",
+      "name": "Yeastar",
+      "url": "https://www.yeastar.com",
+      "pricingUrl": "https://www.yeastar.com/p-series-software-edition/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud and on-premise PBX phone system with unified communications apps.",
+      "model": "quote"
+    },
+    {
+      "slug": "yotpo-sms",
+      "name": "Yotpo SMS & Email",
+      "url": "https://www.yotpo.com/platform/sms-marketing/",
+      "pricingUrl": "https://www.yotpo.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Retention SMS marketing suite tailored for DTC ecommerce brands.",
+      "model": "quote"
+    },
+    {
+      "slug": "zadarma",
+      "name": "Zadarma",
+      "url": "https://zadarma.com",
+      "pricingUrl": "https://zadarma.com/en/tariffs/",
+      "cat": "voip-ucaas",
+      "desc": "Cloud PBX, virtual numbers, and SIP trunking across 100+ countries.",
+      "model": "quote"
+    },
+    {
+      "slug": "zadarma-sip",
+      "name": "Bria (CounterPath)",
+      "url": "https://www.counterpath.com",
+      "pricingUrl": "https://www.counterpath.com/bria-teams/",
+      "cat": "voice-sip-api",
+      "desc": "Cross-platform SIP softphone client for business VoIP teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "zendesk-talk",
+      "name": "Zendesk Talk",
+      "url": "https://www.zendesk.com/service/voice/",
+      "pricingUrl": "https://www.zendesk.com/pricing/",
+      "cat": "ccaas",
+      "desc": "Built-in voice and call routing embedded inside Zendesk support tickets.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Suite Team",
+        "annualMonthly": 55,
+        "monthlyRate": 55,
+        "note": "Support Team $19/agent/mo annual (digital); Suite Team $55/agent/mo; Suite Pro $115/agent/mo.",
+        "sourceUrl": "https://www.zendesk.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    },
+    {
+      "slug": "zipwhip-heymarket",
+      "name": "Heymarket",
+      "url": "https://www.heymarket.com",
+      "pricingUrl": "https://www.heymarket.com/pricing/",
+      "cat": "business-sms",
+      "desc": "Enterprise shared SMS inbox supporting WhatsApp, Apple Messages, and A2P 10DLC.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "Standard",
+        "annualMonthly": 20,
+        "monthlyRate": 24,
+        "note": "Standard $20/user/mo annual (min 2 users, save up to 18%); Plus $41; Pro $62.",
+        "sourceUrl": "https://www.heymarket.com/pricing/",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 2
+      }
+    },
+    {
+      "slug": "zoom-phone",
+      "name": "Zoom Phone",
+      "url": "https://www.zoom.com/en/products/voip-phone/",
+      "pricingUrl": "https://zoom.us/pricing/zoom-phone",
+      "cat": "voip-ucaas",
+      "desc": "Global cloud phone add-on built into the Zoom workplace platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_seat",
+        "planName": "US & CA Unlimited",
+        "annualMonthly": 16,
+        "monthlyRate": 16,
+        "note": "Metered $10.50/user/mo; US & Canada Unlimited $16/user/mo annual; Pro Plus $20.50/user/mo; Power Pack $24.50/user/mo.",
+        "sourceUrl": "https://zoom.us/pricing/zoom-phone",
+        "verifiedDate": "2026-12-21",
+        "minSeats": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "open-source-pbx-sip-and-sms-gateway-guide-2026",
+  "title": "2026 开源 PBX、SIP 代理与短信网关选型指南",
+  "summary": "汇总全部 27 个已核验原始许可、Star 数与活跃日期的开源 PBX、SIP 代理、语音 AI 代理、客户端 SDK 及短信网关仓库，并对比自托管与商业 SaaS 年度总成本。",
+  "publishedDate": "2026-12-21",
+  "sections": [
+    {
+      "heading": "核心结论与非法律免责声明",
+      "paragraphs": [
+        "开源通信软件省去了按坐席计算的软件授权费，但很少能让企业电话真正免费。只要加上双机云主机、备份监控、运营商 SIP 中继、短信接口以及工程师打补丁和排查 NAT 的工时，10 人小团队自托管几乎一定比直接购买商业云电话更贵。真正的成本拐点通常出现在 50 人以上规模、需要定制 AI 语音路由，或者用来替代 Twilio Flex 这类高价呼叫中心坐席。",
+        "本指南盘点了 2026-12-21 CallShearwater 目录中全部 27 个开源仓库，累计 99,126 个 GitHub Star，按用途分为五层：PBX 与交换引擎（7 个仓库）、SIP 代理/NAT/监测与计费（8 个仓库）、语音 AI 代理框架（3 个仓库）、客户端与浏览器 SIP SDK（5 个仓库）以及短信网关（4 个仓库）。需说明的是，FreePBX 运行在 Asterisk 引擎之上，但当前 27 个目录仓库中并未单独收录 Asterisk 条目，因此表格不虚构未收录的数据行。",
+        "重要法律、开源许可与电信合规声明：下文所有许可证归类与义务提醒仅作非法律采购摘要，依据来自 2026-12-21 仓库原始元数据，不构成正式法律意见、版权或专利意见、电信监管意见、TCPA 合规意见、A2P 10DLC 审核意见或 E911 紧急呼叫认证意见。发布商业产品或自建办公电话系统前，请由持牌知识产权与电信律师核查仓库 LICENSE 原文、第三方依赖与法定紧急呼叫义务。"
+      ],
+      "bullets": [
+        "27 个仓库原始许可分布：13 个宽松许可（MIT 7 个、Apache-2.0 3 个、BSD-3-Clause 2 个、BSD-2-Clause 1 个），14 个著作权共享许可（MPL-1.1 1 个、GPL-2.0 4 个、GPL-3.0 6 个、AGPL-3.0 3 个）。",
+        "高关注度项目集中方向：语音 AI 代理框架领先，包括 Pipecat（17,962 Star）与 LiveKit Agents（15,893 Star），其后为 coturn（14,643）、Janus（9,219）和 Fonoster（8,192）。",
+        "更新活跃度核查：27 个仓库中有 24 个在 2026 年 12 月有代码提交；3 个仓库最近更新早于 12 月（Jasmin SMS Gateway 2026-04-26、SIP.js 2026-06-15、playSMS 2026-07-08），选型时需额外核验维护状态。",
+        "10 人团队年度估算结论：含每月 6 小时内部运维（按 $75/小时估算）后，自托管开源 + Telnyx 年总成本达 $7,149.00，高于 Quo Starter + SimpleTexting（$2,868.00/年）和 RingCentral Core + SimpleTexting（$3,468.00/年）两倍以上。",
+        "50 人团队年度估算结论：不含运维人工时为 $6,030.00/年；计入每月 16 小时运维后为 $20,430.00/年，略低于 Aircall Essentials（$20,748.00/年），远低于 Twilio Flex 固定坐席（$93,726.00/年），但仍高于 RingCentral Core（$14,748.00/年）和 Quo Starter（$11,748.00/年）。"
+      ]
+    },
+    {
+      "heading": "27 个已核验开源仓库完整矩阵",
+      "paragraphs": [
+        "下表完整保留了 2026-12-21 CallShearwater 目录中的仓库标识、原始许可名称、Star 数与最近提交日期。另有一处元数据差异需要如实注明：TextBee 条目的仓库字段记录为 vernu/textbee，而目录来源链接指向 https://github.com/textbee/textbee，采购审核时请以实际主仓库为准。",
+        "将 27 个仓库按五个功能层归类能避免错误类比。例如 Kamailio 与 OpenSIPS 是高并发 SIP 代理和负载均衡组件，并非网页软电话；它们通常与 rtpengine、coturn 和 HOMER 组合搭建运营商级转发核心，而不是直接面向前台文员的电话界面。"
+      ],
+      "table": {
+        "headers": ["项目名称", "分层归属", "仓库标识", "原始许可", "Star 数", "最近提交", "主要用途"],
+        "rows": [
+          ["FreeSWITCH", "PBX 与交换引擎", "signalwire/freeswitch", "MPL-1.1", "5,383", "2026-12-18", "可扩展开源通信交换引擎，支持语音、SIP、会议与 IVR。"],
+          ["FreePBX", "PBX 与交换引擎", "FreePBX/core", "GPL-3.0", "197", "2026-12-16", "构建在 Asterisk 之上的网页端 PBX 管理界面。"],
+          ["Fonoster", "PBX 与交换引擎", "fonoster/fonoster", "MIT", "8,192", "2026-12-20", "可编程 VoIP 与 SIP 平台（开源 Twilio 替代方案）。"],
+          ["jambonz", "PBX 与交换引擎", "jambonz/jambonz-feature-server", "MIT", "105", "2026-12-08", "自托管语音 CPaaS 功能服务，支持应用与 AI 代理。"],
+          ["drachtio", "PBX 与交换引擎", "drachtio/drachtio-server", "MIT", "341", "2026-12-08", "面向 Node.js 应用的高性能 SIP 服务框架。"],
+          ["drachtio-srf", "PBX 与交换引擎", "drachtio/drachtio-srf", "MIT", "229", "2026-12-15", "构建于 drachtio-server 之上的 Node.js SIP 路由框架。"],
+          ["Janus", "PBX 与交换引擎", "meetecho/janus-gateway", "GPL-3.0", "9,219", "2026-12-18", "通用开源 WebRTC 与 SIP 网关服务器。"],
+          ["Kamailio", "SIP 代理/NAT/监测", "kamailio/kamailio", "GPL-2.0", "3,029", "2026-12-20", "高性能 SIP 代理、注册与呼叫路由服务器。"],
+          ["OpenSIPS", "SIP 代理/NAT/监测", "OpenSIPS/opensips", "GPL-2.0", "1,561", "2026-12-18", "多功能 SIP 代理、SBC 与负载均衡器。"],
+          ["coturn", "SIP 代理/NAT/监测", "coturn/coturn", "BSD-3-Clause", "14,643", "2026-12-20", "开源 TURN 与 STUN 中继服务，解决 NAT 穿越问题。"],
+          ["rtpengine", "SIP 代理/NAT/监测", "sipwise/rtpengine", "GPL-3.0", "1,017", "2026-12-20", "内核态 RTP/SRTP 媒体代理，常与 Kamailio/OpenSIPS 配合。"],
+          ["HOMER", "SIP 代理/NAT/监测", "sipcapture/homer", "AGPL-3.0", "2,038", "2026-12-19", "开源 SIP 与 VoIP 抓包、监测与排障平台。"],
+          ["sngrep", "SIP 代理/NAT/监测", "irontec/sngrep", "GPL-3.0", "1,219", "2026-12-16", "终端 SIP 抓包与呼叫流程调试工具。"],
+          ["CGRateS", "SIP 代理/NAT/监测", "cgrates/cgrates", "AGPL-3.0", "533", "2026-12-19", "实时电信费率计算、账单与在线计费引擎。"],
+          ["dSIPRouter", "SIP 代理/NAT/监测", "dOpensource/dsiprouter", "Apache-2.0", "238", "2026-12-18", "基于 Kamailio 的 SIP 中继路由与对等网页管理界面。"],
+          ["Pipecat", "语音 AI 代理", "pipecat-ai/pipecat", "BSD-2-Clause", "17,962", "2026-12-20", "开源 Python 实时语音与对话 AI 代理框架。"],
+          ["LiveKit Agents", "语音 AI 代理", "livekit/agents", "Apache-2.0", "15,893", "2026-12-20", "开源实时语音 AI 电话与 WebRTC 代理框架。"],
+          ["Bolna", "语音 AI 代理", "bolna-ai/bolna", "MIT", "865", "2026-12-20", "面向电话呼叫的开源对话语音 AI 代理平台。"],
+          ["PJSIP", "客户端与浏览器 SDK", "pjsip/pjproject", "GPL-2.0", "2,723", "2026-12-18", "C 语言开源 SIP、SDP、RTP 与多媒体通信协议库。"],
+          ["JsSIP", "客户端与浏览器 SDK", "versatica/JsSIP", "MIT", "2,619", "2026-12-19", "基于 WebSocket 的浏览器端 JavaScript SIP 库。"],
+          ["baresip", "客户端与浏览器 SDK", "baresip/baresip", "BSD-3-Clause", "2,300", "2026-12-20", "轻量便携的开源 SIP 客户端与音视频软电话。"],
+          ["SIP.js", "客户端与浏览器 SDK", "onsip/SIP.js", "MIT", "2,111", "2026-06-15", "用于网页软电话与点击拨号的浏览器 SIP 信令库。"],
+          ["Linphone", "客户端与浏览器 SDK", "BelledonneCommunications/linphone-desktop", "GPL-3.0", "527", "2026-12-18", "跨平台桌面与移动端开源 SIP 软电话。"],
+          ["TextBee", "短信网关", "vernu/textbee", "AGPL-3.0", "3,461", "2026-12-20", "利用安卓手机与 REST 接口自建的开源短信网关。"],
+          ["Jasmin SMS Gateway", "短信网关", "jookies/jasmin", "Apache-2.0", "1,220", "2026-04-26", "支持 SMPP 与 HTTP 接口的高吞吐开源短信网关。"],
+          ["playSMS", "短信网关", "playsms/playsms", "GPL-3.0", "898", "2026-07-08", "多网关短信管理与群发网页门户系统。"],
+          ["Gammu", "短信网关", "gammu/gammu", "GPL-2.0", "603", "2026-12-19", "通过 GSM 调制解调器发送短信的命令行工具与常驻程序。"]
+        ]
+      }
+    },
+    {
+      "heading": "各技术层选型要点",
+      "paragraphs": [
+        "成熟的生产环境通常组合三到四个不同层次的开源组件，而不是把所有职责堆进单个程序里。理清各层分工能明显降低后期排查故障的工作量。",
+        "在 PBX 与交换引擎层，FreePBX 适合习惯网页配置的小型 IT 团队，底层依赖 Asterisk（Asterisk 未作为独立行纳入本目录 27 个仓库统计）。FreeSWITCH 采用 MPL-1.1 许可，更适合高并发会议、自定义媒体处理与复杂 IVR。想自建类似 Twilio 编程接口的团队，通常在 MIT 许可的 Fonoster、jambonz 与 drachtio 加 drachtio-srf 组合之间选择；需要连接浏览器 WebRTC 与 SIP 中继时常用 Janus。",
+        "在 SIP 代理、NAT、监测与计费层，Kamailio 和 OpenSIPS 负责注册、路由、灾备与边缘安全，dSIPRouter 在 Kamailio 外层提供 Apache-2.0 网页界面以减少手写路由脚本。媒体穿越常用内核态 rtpengine 搭配 coturn（TURN/STUN）。线上排障阶段，sngrep 适合在命令行实时查看信令流，HOMER 负责跨节点归档历史抓包，若涉及转售分钟数或预付费抵扣则常搭配 CGRateS。"
+      ],
+      "bullets": [
+        "语音 AI 代理（3 个仓库）：Pipecat（17,962 Star，BSD-2-Clause）、LiveKit Agents（15,893 Star，Apache-2.0）与 Bolna（865 Star，MIT）均允许自行部署对话流程，但语音识别、大模型调用、语音合成以及 PSTN 线路仍会产生按量账单。",
+        "客户端与浏览器 SDK（5 个仓库）：网页拨号盘优先考虑 MIT 许可的 JsSIP 或 SIP.js（注意 JsSIP 提交至 2026-12-19，SIP.js 停在 2026-06-15）；嵌入式设备适合 BSD-3-Clause 的 baresip；闭源桌面或移动端软件引入 PJSIP（GPL-2.0）或 Linphone（GPL-3.0）前须完成许可法务核查。",
+        "短信网关（4 个仓库）：Jasmin SMS Gateway（Apache-2.0）对接 SMPP 运营商通道；playSMS（GPL-3.0）提供多网关网页后台；Gammu（GPL-2.0）驱动蜂窝调制解调器；TextBee（AGPL-3.0）借用安卓手机转发 REST 短信。需注意手机卡/调制解调器转发方案不适合美国商业大批量短信，使用前须确认运营商条款与 A2P 10DLC 合规要求。"
+      ]
+    },
+    {
+      "heading": "原始许可分布与非法律采购提示",
+      "paragraphs": [
+        "将开源组件嵌入闭源 SaaS 或对外分发的移动应用时，不同许可证的要求差异很大。仅在公司内部运行未修改的 GPL 服务器通常不触发源码公开要求，但把修改后的 AGPL-3.0 程序作为网络服务提供给外部客户，或将 GPL-2.0/GPL-3.0 库打包进闭源客户端，都会带来额外的源码提供义务考量。",
+        "下表仅依据 2026-12-21 目录原始许可标签归类全部 27 个仓库，供与法务沟通时核对问题清单使用，不构成任何法律建议。"
+      ],
+      "table": {
+        "headers": ["许可证类型", "仓库数量", "对应目录项目", "非法律采购与集成提示"],
+        "rows": [
+          ["MIT", "7", "Bolna、drachtio、drachtio-srf、Fonoster、jambonz、JsSIP、SIP.js", "宽松许可，通常允许用于商业闭源软件与云服务，须保留版权与许可声明。"],
+          ["Apache-2.0", "3", "dSIPRouter、Jasmin SMS Gateway、LiveKit Agents", "宽松许可，条款内含明确专利授权说明，须保留声明并标注修改内容。"],
+          ["BSD-3-Clause", "2", "baresip、coturn", "宽松许可，须保留版权声明，且不得未经授权借贡献者名义做商业宣传。"],
+          ["BSD-2-Clause", "1", "Pipecat", "宽松许可，源码或二进制分发时保留版权声明、条件与免责条款。"],
+          ["MPL-1.1", "1", "FreeSWITCH", "文件级弱共享许可，修改受该许可覆盖的文件通常须公开相应文件源码。"],
+          ["GPL-2.0", "4", "Gammu、Kamailio、OpenSIPS、PJSIP", "强共享许可。在闭源客户端中链接 PJSIP 等库前，须评估合规风险或商业双授权。"],
+          ["GPL-3.0", "6", "FreePBX、Janus、Linphone、playSMS、rtpengine、sngrep", "强共享许可（v3 增加反硬件限制与专利条款），请区分内部运行与对外分发。"],
+          ["AGPL-3.0", "3", "CGRateS、HOMER、TextBee", "网络强共享许可，将修改版通过网络提供给外部用户时通常触发提供源码要求。"]
+        ]
+      }
+    },
+    {
+      "heading": "自托管年度总成本对比商业 SaaS（估算模型）",
+      "paragraphs": [
+        "表中所有开源项目的软件授权费都是 $0/月，但真实预算包含云服务器、备份监测、语音中继、短信接口和工程师日常维护工时。下表按两档企业规模，将自托管开源组合与 2026-12-21 已核验的商业 SaaS 实价并排对比：10 人小微团队（5 个号码、月 3,000 分钟、3 并发 SIP 通道、月 2,500 条短信）与 50 人中型机构（20 个号码、月 15,000 分钟、12 并发 SIP 通道、月 10,000 条短信）。",
+        "以下基础设施与人工为示例估算假设（非厂商报价）：10 人团队服务器及备份 $100/月（$1,200/年），运维人工按每月 6 小时 x $75/小时（$5,400/年）；50 人团队服务器及备份 $300/月（$3,600/年），运维人工按每月 16 小时 x $75/小时（$14,400/年）。语音分别按 Telnyx（$0.007/分钟混合 + $1.00/号码）和 SIP.US（$19.99/通道 + $1.00/号码）计算。短信方面，开源、3CX 与 Twilio Flex 使用 Plivo SMS API（2,500 条 $19.75/月，10,000 条 $77.50/月）；Quo、RingCentral 与 Aircall 统一叠加 SimpleTexting 年付档位（$89.00/月与 $229.00/月）以便横向比较群发短信能力。Quo 已含每人 1 个号码，其余商业方案未计额外加购号码与税费。"
+      ],
+      "table": {
+        "headers": ["部署方案", "10 人年总成本（美元）", "10 人折合月费", "50 人年总成本（美元）", "50 人折合月费", "成本核心变量"],
+        "rows": [
+          ["开源 + Telnyx（不含人工）", "$1,749.00", "$145.75", "$6,030.00", "$502.50", "仅算现金账单，隐藏了补丁升级与值班排查工时。"],
+          ["开源 + Telnyx（含运维人工）", "$7,149.00", "$595.75", "$20,430.00", "$1,702.50", "内部工时（10 人 $5,400/年，50 人 $14,400/年）占最大比重。"],
+          ["开源 + SIP.US（含运维人工）", "$7,616.64", "$634.72", "$22,048.56", "$1,837.38", "10 人配 3 通道（$59.97/月）；50 人配 12 通道（$239.88/月）。"],
+          ["3CX 16SC Basic + SIP.US（混合）", "$4,736.64", "$394.72", "$13,708.56", "$1,142.38", "$300/年授权费，运维假设减半，主机费用按 60% 估算。"],
+          ["Quo Starter + SimpleTexting", "$2,868.00", "$239.00", "$11,748.00", "$979.00", "Quo 年付 $15/人/月（含每人 1 号）加短信套餐。"],
+          ["RingCentral Core + SimpleTexting", "$3,468.00", "$289.00", "$14,748.00", "$1,229.00", "RingEX Core 年付 $20/人/月加短信套餐。"],
+          ["Aircall Essentials + SimpleTexting", "$4,668.00", "$389.00", "$20,748.00", "$1,729.00", "Aircall 年付 $30/人/月加短信套餐。"],
+          ["Twilio Flex 固定坐席 + Twilio + Plivo 短信", "$18,810.00", "$1,567.50", "$93,726.00", "$7,810.50", "Flex $150/人/月 + $0.014/分钟 + $1.15 号码 + 短信 API。"]
+        ]
+      }
+    },
+    {
+      "heading": "50 人团队成本拆解算式",
+      "paragraphs": [
+        "把 50 人规模的每一项费用拆开算清楚，更容易看清自托管到底在什么情况下省钱。条件设定为 50 名员工、20 个本地号码、月 15,000 分钟通话、12 条并发 SIP 通道（平均每通道 1,250 分钟/月以留足峰值余量）以及月 10,000 条短信。"
+      ],
+      "bullets": [
+        "开源 + Telnyx（计入运维人工）：主机与备份 $300.00 + 语音（15,000 x $0.007 = $105.00）+ 号码（20 x $1.00 = $20.00）+ Plivo SMS API $77.50 + 运维人工（16 小时 x $75 = $1,200.00）= $1,702.50/月，合计 $20,430.00/年。",
+        "开源 + Telnyx（不计人工）：仅 $502.50/月，合计 $6,030.00/年——如果全职工程师每月实际投入两天处理 NAT、证书续期或运营商工单，这个数字会严重低估真实开销。",
+        "3CX 16SC Basic 混合参考：$300.00/年授权（$25.00/月）+ 主机 $180.00 + SIP.US 12 通道 $239.88 + 20 个号码 $20.00 + Plivo SMS API $77.50 + 减半人工（8 小时 x $75 = $600.00）= $1,142.38/月，合计 $13,708.56/年。16 路并发对 50 人约 3:1 复用；通话密集机构可按目录备注改选 24SC Basic（$600/年）或 24SC Pro（$450/年）。",
+        "RingCentral Core + SimpleTexting：(50 x $20.00) + $229.00 = $1,229.00/月，合计 $14,748.00/年。",
+        "Aircall Essentials + SimpleTexting：(50 x $30.00) + $229.00 = $1,729.00/月，合计 $20,748.00/年，比计入人工的开源 + Telnyx 每年贵 $318.00。",
+        "Twilio Flex 固定坐席参考：(50 x $150.00) + (15,000 x $0.014) + (20 x $1.15) + $77.50 = $7,500.00 + $210.00 + $23.00 + $77.50 = $7,810.50/月，合计 $93,726.00/年。相比之下自托管每年留出 $73,296.00 差额，足以支撑基于 jambonz、Fonoster 或 LiveKit Agents 的专属工程建设。"
+      ]
+    },
+    {
+      "heading": "维护活跃度与安全运维检查清单",
+      "paragraphs": [
+        "暴露在公网上的 SIP 服务通常在上线数分钟内就会遭遇自动化扫描和盗打试探。决定自托管之前，务必核查上游仓库活跃状态，并在第一天就配置防盗打与安全措施。",
+        "在 27 个目录仓库中，有 24 个在 2026 年 12 月有提交记录。早于 12 月的 3 个仓库分别是 Jasmin SMS Gateway（2026-04-26）、SIP.js（2026-06-15）与 playSMS（2026-07-08）。提交间隔较长并不代表软件失效（成熟信令库往往改动少），但在新建重要业务时应先查看未修复的安全议题与依赖更新情况。"
+      ],
+      "bullets": [
+        "在运营商后台设防盗打限制：公开 SIP 注册端口前，先在 Telnyx、Plivo 或 SIP.US 后台关闭高风险国际呼出并设置单日消费上限。",
+        "区分实时抓包与历史归档：命令行 sngrep 适合现场排查呼叫流程；HOMER 保存了电话号码等敏感信令记录，须限制访问权限并配置保留天数。",
+        "先在测试环境验证升级：为系统内核更新、rtpengine 内核模块编译、TLS 证书续期及 FreePBX 模块更新设立固定维护窗口。",
+        "单独核实 E911 与短信合规：自建 PBX 或短信网关并不能免除 E911 地址上报、TCPA 授权及 A2P 10DLC 报备义务。",
+        "准备操作手册避免单点依赖：若公司里只有一名工程师熟悉 Kamailio 路由脚本或 CGRateS 计费表，应把人员替补风险纳入与商业 SaaS 的比较。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 27 个开源仓库表里没有单列 Asterisk？",
+      "a": "2026-12-21 的 CallShearwater 开源目录共收录 27 个已核验仓库，其中包含了运行在 Asterisk 之上的网页管理端 FreePBX（FreePBX/core，GPL-3.0），但未单独收录 Asterisk 本身。为确保每一行的仓库名、Star 数、原始许可与提交日期均可核对，本表不额外添加目录之外的条目。"
+    },
+    {
+      "q": "自托管开源电话系统到底在什么规模下比商业 SaaS 更划算？",
+      "a": "计入每小时 $75 的内部运维估算工时后，10 人小团队自托管（$7,149/年）显著贵于 Quo + SimpleTexting（$2,868/年）与 RingCentral + SimpleTexting（$3,468/年）。到了 50 人左右，自托管（$20,430/年）开始略低于 Aircall（$20,748/年）；若对比 $150/坐席/月的 Twilio Flex（$93,726/年）或需要高度定制 AI 语音路由，开源自托管优势才非常明显。"
+    },
+    {
+      "q": "这 27 个仓库中哪些是宽松许可，哪些是共享许可？",
+      "a": "宽松许可共 13 个：MIT（7 个）、Apache-2.0（3 个）、BSD-3-Clause（2 个）和 BSD-2-Clause（1 个）。共享许可共 14 个：MPL-1.1（1 个：FreeSWITCH）、GPL-2.0（4 个：Gammu、Kamailio、OpenSIPS、PJSIP）、GPL-3.0（6 个：FreePBX、Janus、Linphone、playSMS、rtpengine、sngrep）与 AGPL-3.0（3 个：CGRateS、HOMER、TextBee）。商业发布前务必咨询持牌律师。"
+    },
+    {
+      "q": "使用 Pipecat 或 LiveKit Agents 后，AI 电话就完全免费了吗？",
+      "a": "不是。Pipecat（BSD-2-Clause，17,962 Star）、LiveKit Agents（Apache-2.0，15,893 Star）和 Bolna（MIT，865 Star）省去了平台包装溢价，但仍需承担云服务器、PSTN SIP 通话费、语音识别、大模型推理与语音合成接口费用（或自备 GPU 服务器成本）。"
+    },
+    {
+      "q": "美国商业短信能不能直接用 TextBee 或 Gammu 发送？",
+      "a": "通常不建议用于大批量商业短信。TextBee（AGPL-3.0，安卓手机中继）和 Gammu（GPL-2.0，GSM 调制解调器）更适合小体量提醒或实验环境；使用普通手机卡群发商业短信易被运营商停卡，送达率也无保障，且无法替代 A2P 10DLC 合规报备。"
+    },
+    {
+      "q": "27 个仓库中哪些项目最近代码更新较早？",
+      "a": "截至 2026-12-21，24 个仓库在 2026 年 12 月有提交；较早的三个是 Jasmin SMS Gateway（2026-04-26）、SIP.js（2026-06-15）与 playSMS（2026-07-08）。引入新项目前建议检查最新议题与依赖安全补丁。"
+    },
+    {
+      "q": "为什么 TextBee 在目录中有两个不同的仓库地址？",
+      "a": "在 2026-12-21 的目录快照中，TextBee 的仓库字段记录为 vernu/textbee，而来源链接指向 https://github.com/textbee/textbee。本指南如实保留两处信息，方便采购人员在安全审查时核实官方主仓库。"
+    }
+  ],
+  "sources": [
+    { "label": "FreeSWITCH (signalwire/freeswitch)", "url": "https://github.com/signalwire/freeswitch" },
+    { "label": "FreePBX (FreePBX/core)", "url": "https://github.com/FreePBX/core" },
+    { "label": "Fonoster (fonoster/fonoster)", "url": "https://github.com/fonoster/fonoster" },
+    { "label": "jambonz (jambonz/jambonz-feature-server)", "url": "https://github.com/jambonz/jambonz-feature-server" },
+    { "label": "drachtio (drachtio/drachtio-server)", "url": "https://github.com/drachtio/drachtio-server" },
+    { "label": "drachtio-srf (drachtio/drachtio-srf)", "url": "https://github.com/drachtio/drachtio-srf" },
+    { "label": "Janus Gateway (meetecho/janus-gateway)", "url": "https://github.com/meetecho/janus-gateway" },
+    { "label": "Kamailio (kamailio/kamailio)", "url": "https://github.com/kamailio/kamailio" },
+    { "label": "OpenSIPS (OpenSIPS/opensips)", "url": "https://github.com/OpenSIPS/opensips" },
+    { "label": "coturn (coturn/coturn)", "url": "https://github.com/coturn/coturn" },
+    { "label": "rtpengine (sipwise/rtpengine)", "url": "https://github.com/sipwise/rtpengine" },
+    { "label": "HOMER (sipcapture/homer)", "url": "https://github.com/sipcapture/homer" },
+    { "label": "sngrep (irontec/sngrep)", "url": "https://github.com/irontec/sngrep" },
+    { "label": "CGRateS (cgrates/cgrates)", "url": "https://github.com/cgrates/cgrates" },
+    { "label": "dSIPRouter (dOpensource/dsiprouter)", "url": "https://github.com/dOpensource/dsiprouter" },
+    { "label": "Pipecat (pipecat-ai/pipecat)", "url": "https://github.com/pipecat-ai/pipecat" },
+    { "label": "LiveKit Agents (livekit/agents)", "url": "https://github.com/livekit/agents" },
+    { "label": "Bolna (bolna-ai/bolna)", "url": "https://github.com/bolna-ai/bolna" },
+    { "label": "PJSIP (pjsip/pjproject)", "url": "https://github.com/pjsip/pjproject" },
+    { "label": "JsSIP (versatica/JsSIP)", "url": "https://github.com/versatica/JsSIP" },
+    { "label": "baresip (baresip/baresip)", "url": "https://github.com/baresip/baresip" },
+    { "label": "SIP.js (onsip/SIP.js)", "url": "https://github.com/onsip/SIP.js" },
+    { "label": "Linphone (BelledonneCommunications/linphone-desktop)", "url": "https://github.com/BelledonneCommunications/linphone-desktop" },
+    { "label": "TextBee（目录来源链接）", "url": "https://github.com/textbee/textbee" },
+    { "label": "Jasmin SMS Gateway (jookies/jasmin)", "url": "https://github.com/jookies/jasmin" },
+    { "label": "playSMS (playsms/playsms)", "url": "https://github.com/playsms/playsms" },
+    { "label": "Gammu (gammu/gammu)", "url": "https://github.com/gammu/gammu" },
+    { "label": "3CX — 年度 PBX 授权定价", "url": "https://www.3cx.com/ordering/pricing/" },
+    { "label": "Quo (OpenPhone) — 定价", "url": "https://www.quo.com/pricing" },
+    { "label": "RingCentral — 企业云电话定价", "url": "https://www.ringcentral.com/pricing/business-phone" },
+    { "label": "Aircall — 定价", "url": "https://aircall.io/pricing/" },
+    { "label": "Twilio Flex — 定价", "url": "https://www.twilio.com/en-us/flex/pricing" },
+    { "label": "SimpleTexting — 定价", "url": "https://simpletexting.com/pricing/" },
+    { "label": "SIP.US — 无限量 SIP 中继定价", "url": "https://www.sip.us/pricing/" },
+    { "label": "Telnyx — 语音接口与 SIP 中继定价", "url": "https://telnyx.com/pricing/voice-api" },
+    { "label": "Plivo — 美国短信接口定价", "url": "https://www.plivo.com/sms/pricing/us/" }
+  ]
+}
