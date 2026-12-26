@@ -31,7 +31,7 @@
     },
     "prod": {
       "name": "call-shearwater-dir",
-      "routes": [{ "pattern": "callshearwater.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [{ "pattern": "callshearwater.windseed.app/*", "zone_name": "windseed.app" }, { "pattern": "callshearwater-dev.windseed.app/*", "zone_name": "windseed.app" }],
       "triggers": { "crons": ["41 6 * * *"] },
       "vars": {
         "SITE_STAGE": "prod",
