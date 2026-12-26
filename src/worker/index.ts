@@ -122,7 +122,13 @@ export default {
       });
     }
 
-    return handler.fetch(request);
+    const resp = await handler.fetch(request);
+    if (url.hostname.includes("-dev.")) {
+      const headers = new Headers(resp.headers);
+      headers.set("X-Robots-Tag", "noindex, nofollow");
+      return new Response(resp.body, { status: resp.status, headers });
+    }
+    return resp;
   },
 
   async scheduled(_controller: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
